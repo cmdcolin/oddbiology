@@ -21,6 +21,7 @@ Please feel free to make PRs for more stuff!
 - [Inheritance without DNA](#inheritance-without-dna)
 - [Horizontal gene transfer](#horizontal-gene-transfer)
 - [Viruses, transposons and pseudogenes](#viruses-transposons-and-pseudogenes)
+- [See also](#see-also)
 
 ## Evolution
 
@@ -664,5 +665,12 @@ about 20 copies of the tumor suppressor TP53, where humans have one
 [(Vazquez et al. 2018)](<https://www.cell.com/cell-reports/fulltext/S2211-1247(18)31145-8>)
 
 [(McRae, ScienceAlert)](https://www.sciencealert.com/lif6-pseudogene-elephant-tumour-suppression-solution-petos-paradox)
+
+## See also
+
+- [oddgenes](https://github.com/cmdcolin/oddgenes): biology that breaks the
+  assumptions built into bioinformatics software
+- [oddbioinformatics](https://github.com/cmdcolin/oddbioinformatics): quirks
+  in file formats, reference genomes and alignment
 
 ## Send PRs for more things!
