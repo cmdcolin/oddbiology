@@ -566,7 +566,7 @@ opening up their DNA to outside fragments. Some of these foreign genes are
 functional and help them survive.
 
 [(Bdelloid rotifer)](https://en.wikipedia.org/wiki/Bdelloid_rotifer)
-[(source)](https://www.nature.com/articles/nature07817)
+[(Gladyshev et al. 2008)](https://doi.org/10.1126/science.1156407)
 
 ### A bacterial gene in the coffee berry borer beetle
 
