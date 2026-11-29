@@ -6,6 +6,7 @@ This repo covers weird biology in general — things that don't entirely fit int
 oddgenes (which focuses on gene annotations and bioinformatics assumptions).
 
 Please feel free to make PRs for more stuff!
+
 ## Evolution
 
 ### Odd evolutionary relationships
@@ -127,7 +128,7 @@ https://en.wikipedia.org/wiki/Dosage_compensation
 
 ### Large numbers of chromosomes in a butterfly
 
-<a href="https://commons.wikimedia.org/wiki/File:PolyommatusAtlanticaMMUpUnAC1.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/PolyommatusAtlanticaMMUpUnAC1.jpg/500px-PolyommatusAtlanticaMMUpUnAC1.jpg" width="300" alt="Atlas blue butterfly specimens"></a>
+<a href="https://commons.wikimedia.org/wiki/File:PolyommatusAtlanticaMMUpUnAC1.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/PolyommatusAtlanticaMMUpUnAC1.jpg/500px-PolyommatusAtlanticaMMUpUnAC1.jpg" width="300" alt="Atlas blue butterfly, upper and under side of a male specimen"></a>
 
 The Atlas blue butterfly has 229 pairs of chromosomes — the highest number among
 animals that haven't simply duplicated their whole genome. Its close relative
@@ -144,8 +145,8 @@ See also https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count
 
 Male platypus has five X and five Y chromosomes. Some of those sex chromosomes
 are more similar to bird chromosomes than to other mammal sex chromosomes. The
-platypus also lacks the usual mammalian sex-determining gene (SRY), using a
-different gene (AMH) instead.
+platypus also lacks the usual mammalian sex-determining gene (SRY); a Y-linked
+copy of a different gene (AMH) is the leading candidate instead.
 
 https://en.wikipedia.org/wiki/Platypus#Evolution
 
@@ -184,7 +185,7 @@ https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html
 
 ### Bdelloid rotifers — animals full of foreign DNA
 
-<a href="https://commons.wikimedia.org/wiki/File:Bdelloid.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bdelloid.JPG/500px-Bdelloid.JPG" width="300" alt="Bdelloid rotifer under the microscope"></a>
+<a href="https://commons.wikimedia.org/wiki/File:Bdelloid.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bdelloid.JPG/500px-Bdelloid.JPG" width="300" alt="Bdelloid rotifers and their jaws under an electron microscope"></a>
 
 Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
 tens of millions of years. Instead of swapping genes through mating, their genomes are packed with
@@ -261,7 +262,8 @@ https://www.nature.com/articles/d41586-017-00612-y
 
 _Wolbachia_ is a bacterium that infects an estimated 40-60% of all insect
 species. It manipulates host reproduction in wild ways: killing males, turning
-genetic males into females, or enabling females to reproduce without mating. It
+genetic males into females, enabling females to reproduce without mating, or
+making the sperm of infected males lethal to the eggs of uninfected females. It
 spreads by being passed from mother to offspring and has become so integrated
 that some species can no longer survive without it.
 
@@ -336,7 +338,6 @@ A number of examples listed here https://en.wikipedia.org/wiki/Sexual_conflict
 
 - Kangaroos have "three vaginas" https://grist.org/animals/kangaroo-genitals-are-weirder-than-you-ever-thought-possible-2/
 
-
 ## Non-random segregation of chromosomes
 
 Normally we assume each chromosome has a 50/50 chance of ending up in either
@@ -352,8 +353,10 @@ Examples:
   during sperm production (spermatogenesis), ensuring all offspring are female
 - **Moths (ZZ/Z0 type, e.g. Talaeporia tubulosa)**: Z chromosome
   segregation is influenced by temperature and maternal age
-- **Butterflies and moths (ZZ/ZW type)**: in some species the W chromosome
-  preferentially enters the egg cell, skewing broods toward females
+- **Butterflies (ZZ/ZW type, e.g. Danaus and Acraea)**: some females produce
+  only daughters, which was attributed to the W chromosome always entering the
+  egg cell. Later work traced these all-female broods to male-killing bacteria
+  such as _Wolbachia_ and _Spiroplasma_
 - **Flowering plants (e.g. maize K10 chromosome)**: K10 is an abnormal version
   of chromosome 10 that cheats during meiosis — it hijacks the cell division
   machinery so it ends up in the egg cell ~70% of the time instead of 50%
@@ -361,7 +364,8 @@ Examples:
   chromosomes, but only the mother's are switched on and passed to offspring
 - **B chromosomes in plants (e.g. Lilium callosum)**: B chromosomes are extra
   "selfish" chromosomes with no known function that accumulate across
-  generations by biasing their own transmission
+  generations by biasing their own transmission — in this lily the B chromosome
+  reaches the egg cell ~80% of the time
 - **Drosophila segregation distorters**: selfish chromosomes in fruit flies
   hijack a sperm quality-control checkpoint to destroy sperm that lack the
   selfish chromosome — independently evolved in multiple species using the same trick
@@ -421,7 +425,5 @@ from ancient retroviruses that infected our ancestors. Different mammalian
 lineages independently captured different retroviruses for this purpose.
 
 https://en.wikipedia.org/wiki/Syncytin
-
-
 
 ## Send PRs for more things!
