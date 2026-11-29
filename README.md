@@ -20,7 +20,7 @@ Try our game https://phyloguessr.com to test your knowledge of these!
 - Humans are more closely related to a sea urchin than a fly or worm (https://www.abc.net.au/science/articles/2006/11/10/1785449.htm)
 - Comb jellies are likely the sibling group to all other animals, not sponges (https://www.mbari.org/news/genetic-research-offers-new-perspective-on-the-early-evolution-of-animals/)
 - Oak trees are more related to pumpkins than to pine trees (https://www.youtube.com/watch?v=ONVpFtiD-fo)
-- Horses are more closely related to rhinos than antelope (even vs odd toed ungulates) (https://positivepeerpressure.blog/quirky-evolution-5-unlikely-animal-relatives-hiding-in-plain-sight-6e08cfd299a7)
+- Horses are more closely related to rhinos than antelope (even vs odd toed ungulates) (https://en.wikipedia.org/wiki/Odd-toed_ungulate)
 - Hyraxes (rodent-looking mammals) are more related to manatees and elephants than to any rodent (https://en.wikipedia.org/wiki/Hyrax)
 - Bats are more closely related to cows, whales, and pumas compared to flying squirrels https://www.batcon.org/surprising-bat-relatives/
 - Aardvarks are more related to manatees than to armadillos https://www.livescience.com/55241-aardvark-facts.html (bonus: Aardvarks are the only living species of their evolutionary branch)
