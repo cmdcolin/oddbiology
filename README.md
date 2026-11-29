@@ -171,6 +171,23 @@ cells in the world.
 
 https://en.wikipedia.org/wiki/Caulerpa
 
+### Organisms without mitochondria
+
+Almost all eukaryotes have mitochondria, so finding one without them was a big
+deal. _Monocercomonoides exilis_ is a gut microbe of chinchillas that completely
+lost its mitochondria, replacing their essential functions with a system
+borrowed from bacteria. Other organisms like _Giardia_ have heavily reduced remnants, but
+_Monocercomonoides_ appears to have none at all.
+
+https://en.wikipedia.org/wiki/Monocercomonoides
+https://www.cell.com/current-biology/fulltext/S0960-9822(16)30263-9
+
+The salmon parasite _Henneguya zschokkei_ went a different way: it kept the
+organelle but lost the mitochondrial genome and with it the ability to breathe
+oxygen, the first animal known to do so. It is a myxozoan (see Odd organisms above).
+
+https://en.wikipedia.org/wiki/Henneguya_zschokkei
+
 ## New organelles
 
 Mitochondria and chloroplasts began as bacteria living inside other cells, each
@@ -402,7 +419,7 @@ Great apes have 24 chromosome pairs and humans have 23, because human chromosome
 2 is a head-to-head fusion of two ancestral chromosomes, chimpanzee 2A and 2B.
 The fusion point at 2q13 still holds inverted telomere repeats in the middle of
 the chromosome, and the ancestral second centromere survives as a vestigial one
-at 2q21 https://en.wikipedia.org/wiki/Chromosome_2
+around 2q21-q22 https://en.wikipedia.org/wiki/Chromosome_2
 
 ### Range of ploidy
 
@@ -447,23 +464,6 @@ the gene that starts male development in other mammals. Both sexes are XO, with
 a single X, so some other gene must determine sex.
 
 https://en.wikipedia.org/wiki/Ellobius_lutescens
-
-### Organisms without mitochondria
-
-Almost all eukaryotes have mitochondria, so finding one without them was a big
-deal. _Monocercomonoides exilis_ is a gut microbe of chinchillas that completely
-lost its mitochondria, replacing their essential functions with a system
-borrowed from bacteria. Other organisms like _Giardia_ have heavily reduced remnants, but
-_Monocercomonoides_ appears to have none at all.
-
-https://en.wikipedia.org/wiki/Monocercomonoides
-https://www.cell.com/current-biology/fulltext/S0960-9822(16)30263-9
-
-The salmon parasite _Henneguya zschokkei_ went a different way: it kept the
-organelle but lost the mitochondrial genome and with it the ability to breathe
-oxygen, the first animal known to do so. It is a myxozoan (see Odd organisms above).
-
-https://en.wikipedia.org/wiki/Henneguya_zschokkei
 
 ### Seven different "genomes" in a single celled organism
 
@@ -581,6 +581,11 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/
 also https://www.cell.com/cell/fulltext/S0092-8674(19)30097-2
 
 ### Cross-species BovB transposon transfers
+
+BovB is a transposon found in cattle, snakes, lizards and a scattering of other
+animals whose family tree does not match its own, so it must have jumped
+between them, possibly carried by ticks. BovB and the sequences derived from it
+make up about a quarter of the cow genome.
 
 Or "How a quarter of the cow genome came from snakes"
 http://phenomena.nationalgeographic.com/2013/01/01/how-a-quarter-of-the-cow-genome-came-from-snakes/
