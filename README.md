@@ -1,6 +1,6 @@
 # oddbiology
 
-See also https://github.com/cmdcolin/oddgenes
+See also [oddgenes](https://github.com/cmdcolin/oddgenes)
 
 This repo covers weird biology in general — things that don't entirely fit into
 oddgenes (which focuses on gene annotations and bioinformatics assumptions).
@@ -28,41 +28,41 @@ Please feel free to make PRs for more stuff!
 
 <a href="https://commons.wikimedia.org/wiki/File:Hyrax_on_the_Rocks.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hyrax_on_the_Rocks.JPG/500px-Hyrax_on_the_Rocks.JPG" width="300" alt="A hyrax, closer kin to elephants and manatees than to any rodent"></a>
 
-Try our game https://phyloguessr.com to test your knowledge of these!
+Try our game [(source)](https://phyloguessr.com) to test your knowledge of these!
 
-- Mangoes, cashews, and pistachio are related to poison ivy (https://www.scientificamerican.com/article/what-do-cashews-mangoes-and-poison-ivy-have-in-common/)
-- Humans are more closely related to mushrooms than plants (https://gizmodo.com/why-are-mushrooms-more-like-humans-than-they-are-like-p-5940434)
-- Humans are more closely related to a sea urchin than a fly or worm (https://www.abc.net.au/science/articles/2006/11/10/1785449.htm)
-- Comb jellies are likely the sibling group to all other animals, not sponges (https://www.mbari.org/news/genetic-research-offers-new-perspective-on-the-early-evolution-of-animals/)
-- Oak trees are more related to pumpkins than to pine trees (https://www.youtube.com/watch?v=ONVpFtiD-fo)
-- Horses are more closely related to rhinos than antelope (even vs odd toed ungulates) (https://en.wikipedia.org/wiki/Odd-toed_ungulate)
-- Hyraxes (rodent-looking mammals) are more related to manatees and elephants than to any rodent (https://en.wikipedia.org/wiki/Hyrax)
-- Bats are more closely related to cows, whales, and pumas compared to flying squirrels https://www.batcon.org/surprising-bat-relatives/
-- Aardvarks are more related to manatees than to armadillos https://www.livescience.com/55241-aardvark-facts.html (bonus: Aardvarks are the only living species of their evolutionary branch)
-- New world vultures and old world vultures are not very closely related, it is convergent evolution https://en.wikipedia.org/wiki/New_World_vulture
-- Seals are more closely related to dogs than to cats, and even more closely related to bears https://www.youtube.com/watch?v=aAOsf004FqQ
-- Shrews are more closely related to cats than to mice (shrews and hedgehogs are in the same order) https://www.youtube.com/shorts/jRPiiXKmZIA
-- The malaria parasite shares a surprising common ancestor with kelp and other algae — it even keeps a non-photosynthetic but still essential remnant of a chloroplast (the apicoplast), a relic from an ancient ancestor that engulfed a red alga https://www.youtube.com/watch?v=4ejoVBcLP4U https://en.wikipedia.org/wiki/Apicoplast
-- Falcons are more closely related to parrots than to hawks or eagles https://en.wikipedia.org/wiki/Falcon#Systematics_and_evolution
-- Crocodiles are more closely related to birds than to lizards (both are archosaurs) https://en.wikipedia.org/wiki/Archosaur
-- Termites are actually a lineage of cockroaches (nested inside the cockroach family tree) https://en.wikipedia.org/wiki/Termite#Taxonomy
-- Red pandas are not closely related to giant pandas — they're in the weasel/raccoon superfamily https://en.wikipedia.org/wiki/Red_panda
-- Whales evolved from hoofed land mammals and are closely related to hippos https://en.wikipedia.org/wiki/Evolution_of_cetaceans
-- Butterflies are a branch inside the moths, so some moths are closer to butterflies than to other moths https://en.wikipedia.org/wiki/Moth
+- Mangoes, cashews, and pistachio are related to poison ivy [(source)](https://www.scientificamerican.com/article/what-do-cashews-mangoes-and-poison-ivy-have-in-common/)
+- Humans are more closely related to mushrooms than plants [(source)](https://gizmodo.com/why-are-mushrooms-more-like-humans-than-they-are-like-p-5940434)
+- Humans are more closely related to a sea urchin than a fly or worm [(source)](https://www.abc.net.au/science/articles/2006/11/10/1785449.htm)
+- Comb jellies are likely the sibling group to all other animals, not sponges [(source)](https://www.mbari.org/news/genetic-research-offers-new-perspective-on-the-early-evolution-of-animals/)
+- Oak trees are more related to pumpkins than to pine trees [(source)](https://www.youtube.com/watch?v=ONVpFtiD-fo)
+- Horses are more closely related to rhinos than antelope (even vs odd toed ungulates) [(source)](https://en.wikipedia.org/wiki/Odd-toed_ungulate)
+- Hyraxes (rodent-looking mammals) are more related to manatees and elephants than to any rodent [(source)](https://en.wikipedia.org/wiki/Hyrax)
+- Bats are more closely related to cows, whales, and pumas compared to flying squirrels [(source)](https://www.batcon.org/surprising-bat-relatives/)
+- Aardvarks are more related to manatees than to armadillos [(source)](https://www.livescience.com/55241-aardvark-facts.html) (bonus: Aardvarks are the only living species of their evolutionary branch)
+- New world vultures and old world vultures are not very closely related, it is convergent evolution [(source)](https://en.wikipedia.org/wiki/New_World_vulture)
+- Seals are more closely related to dogs than to cats, and even more closely related to bears [(source)](https://www.youtube.com/watch?v=aAOsf004FqQ)
+- Shrews are more closely related to cats than to mice (shrews and hedgehogs are in the same order) [(source)](https://www.youtube.com/shorts/jRPiiXKmZIA)
+- The malaria parasite shares a surprising common ancestor with kelp and other algae — it even keeps a non-photosynthetic but still essential remnant of a chloroplast (the apicoplast), a relic from an ancient ancestor that engulfed a red alga [(YouTube)](https://www.youtube.com/watch?v=4ejoVBcLP4U) [(Wikipedia)](https://en.wikipedia.org/wiki/Apicoplast)
+- Falcons are more closely related to parrots than to hawks or eagles [(source)](https://en.wikipedia.org/wiki/Falcon#Systematics_and_evolution)
+- Crocodiles are more closely related to birds than to lizards (both are archosaurs) [(source)](https://en.wikipedia.org/wiki/Archosaur)
+- Termites are actually a lineage of cockroaches (nested inside the cockroach family tree) [(source)](https://en.wikipedia.org/wiki/Termite#Taxonomy)
+- Red pandas are not closely related to giant pandas — they're in the weasel/raccoon superfamily [(source)](https://en.wikipedia.org/wiki/Red_panda)
+- Whales evolved from hoofed land mammals and are closely related to hippos [(source)](https://en.wikipedia.org/wiki/Evolution_of_cetaceans)
+- Butterflies are a branch inside the moths, so some moths are closer to butterflies than to other moths [(source)](https://en.wikipedia.org/wiki/Moth)
 
 ### No such thing as a...
 
-- "There is no such thing as a shark" (a 2026 preprint suggests most sharks may be closer to rays than to cow sharks and their relatives; not yet settled) https://www.nature.com/articles/d41586-026-00594-w
-- "There is no such thing as a tree" (woody trees are not monophyletic) (https://eukaryotewritesblog.com/2021/05/02/theres-no-such-thing-as-a-tree/) see also https://www.youtube.com/watch?v=j1EXBeBA89w
-- "There is no such thing as a fish" (similar to above) (https://www.businessinsider.com/fish-do-not-exist-2016-8)
+- "There is no such thing as a shark" (a 2026 preprint suggests most sharks may be closer to rays than to cow sharks and their relatives; not yet settled) [(source)](https://www.nature.com/articles/d41586-026-00594-w)
+- "There is no such thing as a tree" (woody trees are not monophyletic) [(source)](https://eukaryotewritesblog.com/2021/05/02/theres-no-such-thing-as-a-tree/) see also [(source)](https://www.youtube.com/watch?v=j1EXBeBA89w)
+- "There is no such thing as a fish" (similar to above) [(source)](https://www.businessinsider.com/fish-do-not-exist-2016-8)
 
 ### Unusual evolutionary transitions
 
-- Horses used to be smaller and have multiple toes, similar to a tapir, but it was reduced to where they walk on their "middle finger" https://www.sci.news/paleontology/modern-horse-toes-12022.html https://en.wikipedia.org/wiki/Evolution_of_the_horse
+- Horses used to be smaller and have multiple toes, similar to a tapir, but it was reduced to where they walk on their "middle finger" [(Sci.News)](https://www.sci.news/paleontology/modern-horse-toes-12022.html) [(Wikipedia)](https://en.wikipedia.org/wiki/Evolution_of_the_horse)
 
 ### Evolutionary hypotheses
 
-- The eukaryotic nucleus evolved from a giant DNA virus? https://en.wikipedia.org/wiki/Viral_eukaryogenesis
+- The eukaryotic nucleus evolved from a giant DNA virus? [(source)](https://en.wikipedia.org/wiki/Viral_eukaryogenesis)
 
 ### Frozen hybrids and clonal seeds in citrus
 
@@ -76,21 +76,21 @@ Adding confusion: chloroplast and mitochondrial DNA are inherited from the
 mother (with only trace paternal leakage), so organelle phylogenies trace just
 the maternal line and disagree with trees built from the hybrid nuclear genome.
 
-- https://www.nature.com/articles/nature25447
-- https://www.pnas.org/doi/10.1073/pnas.2206076119
-- https://academic.oup.com/nsr/article/9/10/nwac114/6608370
-- https://www.nature.com/articles/s41467-021-24653-0
+- [(source)](https://www.nature.com/articles/nature25447)
+- [(source)](https://www.pnas.org/doi/10.1073/pnas.2206076119)
+- [(source)](https://academic.oup.com/nsr/article/9/10/nwac114/6608370)
+- [(source)](https://www.nature.com/articles/s41467-021-24653-0)
 
 ### Convergent evolution examples
 
-https://en.wikipedia.org/wiki/List_of_examples_of_convergent_evolution
+[(source)](https://en.wikipedia.org/wiki/List_of_examples_of_convergent_evolution)
 
 #### Parenting
 
 The concept of 'parental care' evolved independently in many lineages through
 convergent evolution
 
-https://en.wikipedia.org/wiki/Parental_care
+[(source)](https://en.wikipedia.org/wiki/Parental_care)
 
 ## Odd organisms
 
@@ -102,8 +102,8 @@ system, and in most species no muscles. Some are just a handful of cells. They
 were classified as protists for over a century before molecular evidence
 revealed they were animals all along.
 
-https://en.wikipedia.org/wiki/Myxozoa
-https://www.smithsonianmag.com/smart-news/parasite-really-micro-jellyfish-180957326/
+[(Wikipedia)](https://en.wikipedia.org/wiki/Myxozoa)
+[(Smithsonian)](https://www.smithsonianmag.com/smart-news/parasite-really-micro-jellyfish-180957326/)
 
 ### Immortal jellyfish
 
@@ -114,8 +114,8 @@ polyp stage, essentially restarting its life cycle. It does this by reprogrammin
 its own cells (transdifferentiation) — adult cells revert and transform into the
 cell types needed to rebuild a juvenile body.
 
-https://en.wikipedia.org/wiki/Turritopsis_dohrnii
-https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html
+[(Wikipedia)](https://en.wikipedia.org/wiki/Turritopsis_dohrnii)
+[(NHM)](https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html)
 
 ### Wolbachia — the most successful parasite on earth
 
@@ -126,8 +126,8 @@ making the sperm of infected males lethal to the eggs of uninfected females. It
 spreads by being passed from mother to offspring and has become so integrated
 that some species can no longer survive without it.
 
-https://en.wikipedia.org/wiki/Wolbachia
-https://www.nationalgeographic.com/science/article/one-parasite-to-rule-them-all-wolbachia-protects-against-mosquito-borne-diseases
+[(Wikipedia)](https://en.wikipedia.org/wiki/Wolbachia)
+[(Nat Geo)](https://www.nationalgeographic.com/science/article/one-parasite-to-rule-them-all-wolbachia-protects-against-mosquito-borne-diseases)
 
 ### Transmissible cancers
 
@@ -137,9 +137,9 @@ been passing between dogs for thousands of years, the oldest known cell line
 still growing. Tasmanian devils have a facial tumor that spreads by biting, and
 clam cancers drift through seawater and have even jumped between species.
 
-https://en.wikipedia.org/wiki/Clonally_transmissible_cancer
-https://www.nature.com/articles/nature18599
-https://en.wikipedia.org/wiki/Canine_transmissible_venereal_tumor
+[(Wikipedia)](https://en.wikipedia.org/wiki/Clonally_transmissible_cancer)
+[(Nature)](https://www.nature.com/articles/nature18599)
+[(CTVT)](https://en.wikipedia.org/wiki/Canine_transmissible_venereal_tumor)
 
 ## Cells
 
@@ -148,9 +148,9 @@ https://en.wikipedia.org/wiki/Canine_transmissible_venereal_tumor
 Dental plaque bacteria elongate and then split into 3-14 cells in a single cell
 division
 
-https://www.sciencealert.com/bacteria-in-your-mouth-reproduce-in-a-strange-rare-way-scientists-discover
+[(source)](https://www.sciencealert.com/bacteria-in-your-mouth-reproduce-in-a-strange-rare-way-scientists-discover)
 
-More info https://en.wikipedia.org/wiki/Fission_(biology)#Multiple_fission
+More info [(source)](<https://en.wikipedia.org/wiki/Fission_(biology)#Multiple_fission>)
 
 ### A bacterium you can see without a microscope
 
@@ -159,7 +159,7 @@ More info https://en.wikipedia.org/wiki/Fission_(biology)#Multiple_fission
 _Thiomargarita magnifica_, found on sunken mangrove leaves in Guadeloupe, is a
 single bacterial cell about 1 cm long, and some reach 2 cm.
 
-https://en.wikipedia.org/wiki/Thiomargarita_magnifica
+[(source)](https://en.wikipedia.org/wiki/Thiomargarita_magnifica)
 
 ### A seaweed that is one cell
 
@@ -169,7 +169,7 @@ _Caulerpa_ seaweeds grow fronds, stems and root-like holdfasts, yet the whole
 alga is a single cell with many nuclei. They are among the largest single
 cells in the world.
 
-https://en.wikipedia.org/wiki/Caulerpa
+[(source)](https://en.wikipedia.org/wiki/Caulerpa)
 
 ### Organisms without mitochondria
 
@@ -179,14 +179,14 @@ lost its mitochondria, replacing their essential functions with a system
 borrowed from bacteria. Other organisms like _Giardia_ have heavily reduced remnants, but
 _Monocercomonoides_ appears to have none at all.
 
-https://en.wikipedia.org/wiki/Monocercomonoides
-https://www.cell.com/current-biology/fulltext/S0960-9822(16)30263-9
+[(Wikipedia)](https://en.wikipedia.org/wiki/Monocercomonoides)
+[(Cell)](<https://www.cell.com/current-biology/fulltext/S0960-9822(16)30263-9>)
 
 The salmon parasite _Henneguya zschokkei_ went a different way: it kept the
 organelle but lost the mitochondrial genome and with it the ability to breathe
 oxygen, the first animal known to do so. It is a myxozoan (see Odd organisms above).
 
-https://en.wikipedia.org/wiki/Henneguya_zschokkei
+[(source)](https://en.wikipedia.org/wiki/Henneguya_zschokkei)
 
 ## New organelles
 
@@ -200,8 +200,8 @@ UCYN-A, that fixes nitrogen for it. In 2024 it was reclassified as an organelle,
 the first known that fixes nitrogen: it divides in step with the host cell and
 imports proteins made by the host.
 
-https://en.wikipedia.org/wiki/Nitroplast
-https://news.ucsc.edu/2024/04/nitrogen-fixing-organelle/
+[(Wikipedia)](https://en.wikipedia.org/wiki/Nitroplast)
+[(UCSC News)](https://news.ucsc.edu/2024/04/nitrogen-fixing-organelle/)
 
 ### A second origin of chloroplasts
 
@@ -211,7 +211,7 @@ The amoeba _Paulinella chromatophora_ acquired its own photosynthetic organelle
 from a cyanobacterium about 90-140 million years ago, independently of the
 event that gave rise to every plant and algal chloroplast.
 
-https://en.wikipedia.org/wiki/Paulinella
+[(source)](https://en.wikipedia.org/wiki/Paulinella)
 
 ## Photosynthetic animals
 
@@ -224,8 +224,8 @@ those chloroplasts functional inside their own cells — literally retaining
 another organism's photosynthetic machinery. The sea slug _Elysia chlorotica_
 can survive for months on sunlight after a single algal meal this way.
 
-https://en.wikipedia.org/wiki/Kleptoplasty
-https://en.wikipedia.org/wiki/Elysia_chlorotica
+[(Kleptoplasty)](https://en.wikipedia.org/wiki/Kleptoplasty)
+[(Elysia chlorotica)](https://en.wikipedia.org/wiki/Elysia_chlorotica)
 
 ### Solar-powered worms
 
@@ -237,8 +237,8 @@ and cannot survive without them. Acoels are themselves an oddity — long lumped
 in with flatworms, they may be one of the earliest branching groups of
 bilaterally symmetric animals.
 
-https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis
-https://en.wikipedia.org/wiki/Acoela
+[(Symsagittifera roscoffensis)](https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis)
+[(Acoela)](https://en.wikipedia.org/wiki/Acoela)
 
 ### Photosynthetic salamander
 
@@ -248,21 +248,21 @@ Spotted salamander embryos have algae living _inside_ their cells — the only
 known vertebrate with photosynthetic organisms inside its cells. The algae
 provide oxygen and the embryo provides CO2 and nutrients.
 
-https://en.wikipedia.org/wiki/Spotted_salamander#Algal_symbiont
-https://www.nature.com/articles/news.2010.384
+[(Wikipedia)](https://en.wikipedia.org/wiki/Spotted_salamander#Algal_symbiont)
+[(Nature)](https://www.nature.com/articles/news.2010.384)
 
 ## Sex and reproduction
 
 ### Parthenogenesis
 
 Parthenogenesis is reproduction where an embryo grows from unfertilized eggs
-(https://en.wikipedia.org/wiki/Parthenogenesis)
+[(source)](https://en.wikipedia.org/wiki/Parthenogenesis)
 
 Some species (e.g. whiptail lizards) are entirely female
-(https://www.scienceabc.com/nature/animals/are-there-any-all-female-species-in-the-wild.html)
+[(source)](https://www.scienceabc.com/nature/animals/are-there-any-all-female-species-in-the-wild.html)
 
 There are other types of asexual reproduction as well
-https://en.wikipedia.org/wiki/Asexual_reproduction
+[(source)](https://en.wikipedia.org/wiki/Asexual_reproduction)
 
 ### A clonal species that appeared in the pet trade
 
@@ -272,7 +272,7 @@ The marbled crayfish was first noticed in the German aquarium trade in 1995 and
 has no known wild population of origin. Every individual is a triploid female
 that clones herself, and released pets have founded invasive populations.
 
-https://en.wikipedia.org/wiki/Marbled_crayfish
+[(source)](https://en.wikipedia.org/wiki/Marbled_crayfish)
 
 ### Needing sperm without using it
 
@@ -280,7 +280,7 @@ The Amazon molly is an all-female fish. Her eggs only start developing after
 mating with a male of a related species, but his DNA is not passed on, so the
 offspring are clones of the mother.
 
-https://en.wikipedia.org/wiki/Amazon_molly
+[(source)](https://en.wikipedia.org/wiki/Amazon_molly)
 
 ### Queens that lay another species
 
@@ -291,17 +291,17 @@ species, _Messor structor_, to make workers, which are all hybrids. To keep a
 supply, they lay eggs with their own nuclear DNA removed, which develop into
 cloned _M. structor_ males.
 
-https://en.wikipedia.org/wiki/Messor_ibericus#Xenoparity
+[(source)](https://en.wikipedia.org/wiki/Messor_ibericus#Xenoparity)
 
 ### Species with "more than two sexes"?
 
-https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-more-than-2-sexes
+[(source)](https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-more-than-2-sexes)
 
-See also https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems
+See also [(source)](https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems)
 
-- The split gill mushroom _Schizophyllum commune_ has an estimated 23,328 mating types https://en.wikipedia.org/wiki/Schizophyllum_commune
-- The ciliate _Tetrahymena thermophila_ has seven https://en.wikipedia.org/wiki/Tetrahymena
-- White-throated sparrows come in two color morphs set by a chromosomal inversion, and each morph nearly always mates with the other, so the species behaves as if it had four sexes https://en.wikipedia.org/wiki/White-throated_sparrow
+- The split gill mushroom _Schizophyllum commune_ has an estimated 23,328 mating types [(source)](https://en.wikipedia.org/wiki/Schizophyllum_commune)
+- The ciliate _Tetrahymena thermophila_ has seven [(source)](https://en.wikipedia.org/wiki/Tetrahymena)
+- White-throated sparrows come in two color morphs set by a chromosomal inversion, and each morph nearly always mates with the other, so the species behaves as if it had four sexes [(source)](https://en.wikipedia.org/wiki/White-throated_sparrow)
 
 ### Male pregnancy
 
@@ -309,7 +309,7 @@ See also https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems
 
 Male seahorses carry and give birth to the young
 
-https://en.wikipedia.org/wiki/Male_pregnancy
+[(source)](https://en.wikipedia.org/wiki/Male_pregnancy)
 
 ### Males that fuse into females
 
@@ -320,26 +320,26 @@ her permanently, sharing her bloodstream. A body would normally reject that
 like a mismatched transplant; these species have lost key adaptive immunity
 genes, including ones needed to mature antibodies and build T-cell receptors.
 
-https://en.wikipedia.org/wiki/Anglerfish#Reproduction
-https://pubmed.ncbi.nlm.nih.gov/32732279/
+[(Wikipedia)](https://en.wikipedia.org/wiki/Anglerfish#Reproduction)
+[(PubMed)](https://pubmed.ncbi.nlm.nih.gov/32732279/)
 
 ### Sexual cannibalism
 
 Sexual cannibalism is common across the tree of life
-https://en.wikipedia.org/wiki/Sexual_cannibalism
+[(source)](https://en.wikipedia.org/wiki/Sexual_cannibalism)
 
 There are other types of cannibalism also
-https://en.wikipedia.org/wiki/Cannibalism
+[(source)](https://en.wikipedia.org/wiki/Cannibalism)
 
-See also: trophic eggs (eggs as food) https://en.wikipedia.org/wiki/Trophic_egg
+See also: trophic eggs (eggs as food) [(source)](https://en.wikipedia.org/wiki/Trophic_egg)
 
 ### Traumatic insemination
 
-A number of examples listed here https://en.wikipedia.org/wiki/Sexual_conflict
+A number of examples listed here [(source)](https://en.wikipedia.org/wiki/Sexual_conflict)
 
 ### Odd genitalia
 
-- Kangaroos have "three vaginas" https://grist.org/animals/kangaroo-genitals-are-weirder-than-you-ever-thought-possible-2/
+- Kangaroos have "three vaginas" [(source)](https://grist.org/animals/kangaroo-genitals-are-weirder-than-you-ever-thought-possible-2/)
 
 ### Gynandromorphs
 
@@ -353,8 +353,8 @@ are each fertilized. It's been documented in birds, crustaceans, and insects
 such as butterflies, and is sometimes visible as a striking bilateral split in
 coloring.
 
-https://en.wikipedia.org/wiki/Gynandromorph
-https://nautil.us/half-male-half-female-total-animal-234910/
+[(Wikipedia)](https://en.wikipedia.org/wiki/Gynandromorph)
+[(Nautilus)](https://nautil.us/half-male-half-female-total-animal-234910/)
 
 ## Dosage compensation and mosaicism
 
@@ -369,8 +369,8 @@ chromosomes produce patches of orange and black fur, making the mosaicism
 directly visible. This is why calico cats are almost always female — males (XY)
 have only one X, so no mosaicism occurs.
 
-https://en.wikipedia.org/wiki/Calico_cat
-https://en.wikipedia.org/wiki/X-inactivation
+[(Calico cat)](https://en.wikipedia.org/wiki/Calico_cat)
+[(X-inactivation)](https://en.wikipedia.org/wiki/X-inactivation)
 
 ### Dosage compensation solved differently across species
 
@@ -387,7 +387,7 @@ different solution:
 - **Birds**: no known chromosome-wide compensation — males (ZZ) may just
   tolerate higher expression than females (ZW)
 
-https://en.wikipedia.org/wiki/Dosage_compensation
+[(source)](https://en.wikipedia.org/wiki/Dosage_compensation)
 
 ## Genomes
 
@@ -399,10 +399,10 @@ The Atlas blue butterfly has 229 pairs of chromosomes — the highest number amo
 animals that haven't simply duplicated their whole genome. Its close relative
 the common blue has 24 pairs; the chromosomes fragmented rather than duplicated.
 
-https://twitter.com/Jente_O/status/1653469755569782808
-https://www.sanger.ac.uk/news_item/the-tale-of-the-creature-with-the-most-chromosomes/
+[(Twitter)](https://twitter.com/Jente_O/status/1653469755569782808)
+[(Sanger)](https://www.sanger.ac.uk/news_item/the-tale-of-the-creature-with-the-most-chromosomes/)
 
-See also https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count
+See also [(source)](https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count)
 
 ### Chromosome number
 
@@ -411,7 +411,7 @@ males, being haploid, have one. The Indian muntjac has the fewest of any mammal,
 2n = 6 in females and 7 in males, after repeated chromosome fusions. At the
 other end, the adder's-tongue fern Ophioglossum reticulatum is reported at up to
 n = 720, three orders of magnitude more than the ant
-https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count
+[(source)](https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count)
 
 ### Human chromosome 2 is two ape chromosomes fused
 
@@ -419,7 +419,7 @@ Great apes have 24 chromosome pairs and humans have 23, because human chromosome
 2 is a head-to-head fusion of two ancestral chromosomes, chimpanzee 2A and 2B.
 The fusion point at 2q13 still holds inverted telomere repeats in the middle of
 the chromosome, and the ancestral second centromere survives as a vestigial one
-around 2q21-q22 https://en.wikipedia.org/wiki/Chromosome_2
+around 2q21-q22 [(source)](https://en.wikipedia.org/wiki/Chromosome_2)
 
 ### Range of ploidy
 
@@ -429,7 +429,7 @@ with two sets.
 Wikipedia's table of ploidy levels runs from haploid (male European fire ants)
 through the familiar triploid seedless watermelons and hexaploid wheat, out to
 tetratetracontaploid — forty-four sets — in black mulberry
-https://en.wikipedia.org/wiki/Polyploidy#Types
+[(source)](https://en.wikipedia.org/wiki/Polyploidy#Types)
 
 ### Throwing away a fifth of the genome
 
@@ -439,7 +439,7 @@ Sea lamprey embryos delete about 20% of their DNA from every cell that will
 build the body. Only the germline, the cells that make eggs and sperm, keeps
 the full genome.
 
-https://en.wikipedia.org/wiki/Sea_lamprey#Genetics
+[(source)](https://en.wikipedia.org/wiki/Sea_lamprey#Genetics)
 
 ### Large number of sex chromosomes in platypus
 
@@ -450,12 +450,12 @@ are more similar to bird chromosomes than to other mammal sex chromosomes. The
 platypus also lacks the usual mammalian sex-determining gene (SRY); a Y-linked
 copy of a different gene (AMH) is the leading candidate instead.
 
-https://en.wikipedia.org/wiki/Platypus#Evolution
+[(Wikipedia)](https://en.wikipedia.org/wiki/Platypus#Evolution)
 
-https://genomebiology.biomedcentral.com/articles/10.1186/gb-2007-8-11-r243
+[(Genome Biology)](https://genomebiology.biomedcentral.com/articles/10.1186/gb-2007-8-11-r243)
 
 More complete genome sequencing was done 2021
-https://pmc.ncbi.nlm.nih.gov/articles/PMC8081666/
+[(source)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8081666/)
 
 ### A mammal with no Y chromosome
 
@@ -463,14 +463,14 @@ The Transcaucasian mole vole Ellobius lutescens has no Y chromosome and no SRY,
 the gene that starts male development in other mammals. Both sexes are XO, with
 a single X, so some other gene must determine sex.
 
-https://en.wikipedia.org/wiki/Ellobius_lutescens
+[(source)](https://en.wikipedia.org/wiki/Ellobius_lutescens)
 
 ### Seven different "genomes" in a single celled organism
 
 Most cells have two genomes — one in the nucleus, one in the mitochondria. This
 single-celled alga has 7
 
-https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html
+[(source)](https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html)
 
 ### Octopus RNA editing
 
@@ -480,9 +480,9 @@ transcription, rewriting genetic instructions on the fly. This may help them ada
 temperature changes rapidly but appears to come at the cost of slower DNA-level
 evolution.
 
-https://en.wikipedia.org/wiki/RNA_editing#In_cephalopods
-https://www.cell.com/cell/fulltext/S0092-8674(17)30340-6
-https://www.nature.com/articles/d41586-017-00612-y
+[(Wikipedia)](https://en.wikipedia.org/wiki/RNA_editing#In_cephalopods)
+[(Cell)](<https://www.cell.com/cell/fulltext/S0092-8674(17)30340-6>)
+[(Nature)](https://www.nature.com/articles/d41586-017-00612-y)
 
 ## Non-random segregation of chromosomes
 
@@ -491,7 +491,7 @@ daughter cell. Non-random segregation means some chromosomes "cheat" — they ar
 preferentially passed to certain cells, spreading through a population faster
 than expected.
 
-https://en.wikipedia.org/wiki/Non-random_segregation_of_chromosomes
+[(source)](https://en.wikipedia.org/wiki/Non-random_segregation_of_chromosomes)
 
 Examples:
 
@@ -516,14 +516,14 @@ Examples:
   hijack a sperm quality-control checkpoint to destroy sperm that lack the
   selfish chromosome — independently evolved in multiple species using the same trick
 
-https://www.nature.com/articles/s41467-025-68254-7
+[(source)](https://www.nature.com/articles/s41467-025-68254-7)
 
 This is closely related to meiotic drive / gene drive, where selfish genetic
 elements bias their own transmission. Engineered gene drives (e.g. using CRISPR)
 exploit this principle to spread genes through wild populations.
 
-https://en.wikipedia.org/wiki/Intragenomic_conflict#Segregation_distortion
-https://en.wikipedia.org/wiki/Gene_drive
+[(Intragenomic conflict)](https://en.wikipedia.org/wiki/Intragenomic_conflict#Segregation_distortion)
+[(Gene drive)](https://en.wikipedia.org/wiki/Gene_drive)
 
 ## Inheritance without DNA
 
@@ -535,8 +535,8 @@ diseases like mad cow disease and scrapie in mammals. In yeast, prions like
 [PSI+] and [URE3] are genuinely inherited across generations through cell
 division, altering traits with no DNA change involved.
 
-https://en.wikipedia.org/wiki/Prion
-https://en.wikipedia.org/wiki/Yeast_prion
+[(Prion)](https://en.wikipedia.org/wiki/Prion)
+[(Yeast prion)](https://en.wikipedia.org/wiki/Yeast_prion)
 
 ### Transgenerational epigenetic inheritance
 
@@ -546,10 +546,10 @@ can affect descendants garners much attention. Evidence exists in plants,
 C. elegans, and some mammalian contexts, though the extent in humans remains
 debated.
 
-https://en.wikipedia.org/wiki/Transgenerational_epigenetic_inheritance
+[(source)](https://en.wikipedia.org/wiki/Transgenerational_epigenetic_inheritance)
 
 There are skeptics also
-http://www.wiringthebrain.com/2018/07/calibrating-scientific-skepticism-wider.html
+[(source)](http://www.wiringthebrain.com/2018/07/calibrating-scientific-skepticism-wider.html)
 
 ## Horizontal gene transfer
 
@@ -565,8 +565,8 @@ They may pick up foreign genes when they desiccate and rehydrate, temporarily
 opening up their DNA to outside fragments. Some of these foreign genes are
 functional and help them survive.
 
-https://en.wikipedia.org/wiki/Bdelloid_rotifer
-https://www.nature.com/articles/nature07817
+[(Wikipedia)](https://en.wikipedia.org/wiki/Bdelloid_rotifer)
+[(Nature)](https://www.nature.com/articles/nature07817)
 
 ### A bacterial gene in the coffee berry borer beetle
 
@@ -576,9 +576,9 @@ eukaryote, the coffee berry borer beetle appears to have acquired a bacterial
 gene. To work in the beetle the gene gained a poly-A tail and lost the
 Shine-Dalgarno sequence, the ribosome binding site of bacterial mRNAs
 
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/
+[(source)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/)
 
-also https://www.cell.com/cell/fulltext/S0092-8674(19)30097-2
+also [(source)](<https://www.cell.com/cell/fulltext/S0092-8674(19)30097-2>)
 
 ### Cross-species BovB transposon transfers
 
@@ -588,9 +588,9 @@ between them, possibly carried by ticks. BovB and the sequences derived from it
 make up about a quarter of the cow genome.
 
 Or "How a quarter of the cow genome came from snakes"
-http://phenomena.nationalgeographic.com/2013/01/01/how-a-quarter-of-the-cow-genome-came-from-snakes/
+[(source)](http://phenomena.nationalgeographic.com/2013/01/01/how-a-quarter-of-the-cow-genome-came-from-snakes/)
 
-Source http://www.pnas.org/content/110/3/1012.full
+Source [(source)](http://www.pnas.org/content/110/3/1012.full)
 
 ### Every sweet potato is naturally transgenic
 
@@ -599,16 +599,16 @@ engineers use to put genes into plants. The bacterial genes are switched on in
 the crop and missing from its closest wild relatives, so the transfer seems to
 have happened around the time of domestication.
 
-https://en.wikipedia.org/wiki/Sweet_potato#Transgenicity
-https://www.pnas.org/doi/10.1073/pnas.1419685112
+[(Wikipedia)](https://en.wikipedia.org/wiki/Sweet_potato#Transgenicity)
+[(PNAS)](https://www.pnas.org/doi/10.1073/pnas.1419685112)
 
 ### Aphids that make their own pigment
 
 Animals normally get carotenoids, the red and orange pigments, from food. Pea
 aphids make their own, using genes their ancestors picked up from a fungus.
 
-https://en.wikipedia.org/wiki/Acyrthosiphon_pisum
-https://pubmed.ncbi.nlm.nih.gov/20431015/
+[(Wikipedia)](https://en.wikipedia.org/wiki/Acyrthosiphon_pisum)
+[(PubMed)](https://pubmed.ncbi.nlm.nih.gov/20431015/)
 
 ## Viruses, transposons and pseudogenes
 
@@ -618,7 +618,7 @@ Virophages are small viruses that can only replicate inside a cell already
 infected by a giant virus, hijacking the giant virus's machinery and hampering
 it. The first, Sputnik, was found in 2008 in a Paris cooling tower.
 
-https://en.wikipedia.org/wiki/Virophage
+[(source)](https://en.wikipedia.org/wiki/Virophage)
 
 ### Arc — a virus gene co-opted for neuron communication
 
@@ -628,8 +628,8 @@ virus-like shells, packages its own RNA, and ships it between neurons. In fruit
 flies, an independently captured gene (dArc1) does the same thing —
 your neurons are literally sending each other virus-like packages to communicate.
 
-https://www.cell.com/cell/fulltext/S0092-8674(17)31504-0
-https://www.cell.com/cell/fulltext/S0092-8674(17)31502-7
+[(Cell)](<https://www.cell.com/cell/fulltext/S0092-8674(17)31504-0>)
+[(Cell)](<https://www.cell.com/cell/fulltext/S0092-8674(17)31502-7>)
 
 ### Syncytins — retroviral genes essential for the placenta
 
@@ -637,7 +637,7 @@ Syncytins are genes required for building the placenta in mammals, and they come
 from ancient retroviruses that infected our ancestors. Different mammalian
 lineages independently captured different retroviruses for this purpose.
 
-https://en.wikipedia.org/wiki/Syncytin
+[(source)](https://en.wikipedia.org/wiki/Syncytin)
 
 ### A transposon in an intron made the peppered moth black
 
@@ -645,14 +645,14 @@ The industrial melanism that turned British peppered moths black during the
 Industrial Revolution traces to a single transposable element inserted into the
 first intron of the cortex gene. The insertion raises cortex expression and
 leaves the protein sequence unchanged
-https://www.nature.com/articles/nature17951
+[(source)](https://www.nature.com/articles/nature17951)
 
 ### LINE1 important for embryonic development
 
 The host normally silences LINE1 elements, but LINE1 transcription turns out to
 matter for embryonic development.
 
-https://www.ucsf.edu/news/2018/06/410781/not-junk-jumping-gene-critical-early-embryo
+[(source)](https://www.ucsf.edu/news/2018/06/410781/not-junk-jumping-gene-critical-early-embryo)
 
 ### A pseudogene that can protect against cancer in Elephants
 
@@ -661,8 +661,8 @@ switched back on by p53 and kills damaged cells — a "zombie gene" that may hel
 explain why such a large animal gets so little cancer. Elephants also carry
 about 20 copies of the tumor suppressor TP53, where humans have one
 
-https://www.cell.com/cell-reports/fulltext/S2211-1247(18)31145-8
+[(Cell)](<https://www.cell.com/cell-reports/fulltext/S2211-1247(18)31145-8>)
 
-https://www.sciencealert.com/lif6-pseudogene-elephant-tumour-suppression-solution-petos-paradox
+[(ScienceAlert)](https://www.sciencealert.com/lif6-pseudogene-elephant-tumour-suppression-solution-petos-paradox)
 
 ## Send PRs for more things!
