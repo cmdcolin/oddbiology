@@ -154,6 +154,14 @@ https://genomebiology.biomedcentral.com/articles/10.1186/gb-2007-8-11-r243
 More complete genome sequencing was done 2021
 https://pmc.ncbi.nlm.nih.gov/articles/PMC8081666/
 
+### A mammal with no Y chromosome
+
+The Transcaucasian mole vole Ellobius lutescens has no Y chromosome and no SRY,
+the gene that starts male development in other mammals. Both sexes are XO, with
+a single X, so some other gene must determine sex.
+
+https://en.wikipedia.org/wiki/Ellobius_lutescens
+
 ### Organisms without mitochondria
 
 Almost all eukaryotes have mitochondria, so finding one without them was a big
