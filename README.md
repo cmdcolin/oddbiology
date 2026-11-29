@@ -10,6 +10,8 @@ Please feel free to make PRs for more stuff!
 
 ### Odd evolutionary relationships
 
+<a href="https://commons.wikimedia.org/wiki/File:Hyrax_on_the_Rocks.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Hyrax_on_the_Rocks.JPG/500px-Hyrax_on_the_Rocks.JPG" width="300" alt="A hyrax, closer kin to elephants and manatees than to any rodent"></a>
+
 Try our game https://phyloguessr.com to test your knowledge of these!
 
 - Mangoes, cashews, and pistachio are related to poison ivy (https://www.scientificamerican.com/article/what-do-cashews-mangoes-and-poison-ivy-have-in-common/)
@@ -75,6 +77,8 @@ https://en.wikipedia.org/wiki/Parental_care
 
 ## Gynandromorphs
 
+<a href="https://commons.wikimedia.org/wiki/File:Open_wing_basking_position_of_Gynandromorph_of_Athyma_inara_Westwood%2C_1850_-_Colour_Sergeant_butterfly_MG_0820_WLB.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Open_wing_basking_position_of_Gynandromorph_of_Athyma_inara_Westwood%2C_1850_-_Colour_Sergeant_butterfly_MG_0820_WLB.jpg/500px-Open_wing_basking_position_of_Gynandromorph_of_Athyma_inara_Westwood%2C_1850_-_Colour_Sergeant_butterfly_MG_0820_WLB.jpg" width="300" alt="Gynandromorph butterfly, male on one side and female on the other"></a>
+
 Some animals are split male on one side and female on the other — literally half
 and half. In insects this happens when sex chromosomes are distributed unevenly
 during early cell division, so one half of the body develops as male and the
@@ -89,6 +93,8 @@ https://nautil.us/half-male-half-female-total-animal-234910/
 ## Dosage compensation and mosaicism
 
 ### Calico cats and X inactivation mosaicism
+
+<a href="https://commons.wikimedia.org/wiki/File:CalicoCat.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CalicoCat.jpg/500px-CalicoCat.jpg" width="300" alt="Calico cat"></a>
 
 Mammalian females are genetic mosaics: each cell randomly inactivates one X
 chromosome early in development, and all descendant cells keep the same X
@@ -121,6 +127,8 @@ https://en.wikipedia.org/wiki/Dosage_compensation
 
 ### Large numbers of chromosomes in a butterfly
 
+<a href="https://commons.wikimedia.org/wiki/File:PolyommatusAtlanticaMMUpUnAC1.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/PolyommatusAtlanticaMMUpUnAC1.jpg/500px-PolyommatusAtlanticaMMUpUnAC1.jpg" width="300" alt="Atlas blue butterfly specimens"></a>
+
 The Atlas blue butterfly has 229 pairs of chromosomes — the highest number among
 animals that haven't simply duplicated their whole genome. Its close relative
 the common blue has 24 pairs; the chromosomes fragmented rather than duplicated.
@@ -131,6 +139,8 @@ https://www.sanger.ac.uk/news_item/the-tale-of-the-creature-with-the-most-chromo
 See also https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count
 
 ### Large number of sex chromosomes in platypus
+
+<a href="https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg/500px-Duck-billed_platypus_%28Ornithorhynchus_anatinus%29_Scottsdale.jpg" width="300" alt="Platypus"></a>
 
 Male platypus has five X and five Y chromosomes. Some of those sex chromosomes
 are more similar to bird chromosomes than to other mammal sex chromosomes. The
@@ -166,6 +176,8 @@ https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html
 
 ### Bdelloid rotifers — animals full of foreign DNA
 
+<a href="https://commons.wikimedia.org/wiki/File:Bdelloid.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bdelloid.JPG/500px-Bdelloid.JPG" width="300" alt="Bdelloid rotifer under the microscope"></a>
+
 Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
 tens of millions of years. Instead of swapping genes through mating, their genomes are packed with
 DNA from bacteria, fungi, and plants — acquired through horizontal gene transfer.
@@ -180,6 +192,8 @@ https://www.nature.com/articles/nature07817
 
 ### Kleptoplasty
 
+<a href="https://commons.wikimedia.org/wiki/File:Elysia-chlorotica-body.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Elysia-chlorotica-body.jpg/500px-Elysia-chlorotica-body.jpg" width="300" alt="The sea slug Elysia chlorotica, green from stolen chloroplasts"></a>
+
 Some animals eat algae, digest everything except the chloroplasts, and keep
 those chloroplasts functional inside their own cells — literally retaining
 another organism's photosynthetic machinery. The sea slug _Elysia chlorotica_
@@ -189,6 +203,8 @@ https://en.wikipedia.org/wiki/Kleptoplasty
 https://en.wikipedia.org/wiki/Elysia_chlorotica
 
 ### Solar-powered worms
+
+<a href="https://commons.wikimedia.org/wiki/File:Symsagittifera_roscoffensis%28Jersey%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Symsagittifera_roscoffensis%28Jersey%29.jpg/500px-Symsagittifera_roscoffensis%28Jersey%29.jpg" width="300" alt="Symsagittifera roscoffensis worms, green from their algae"></a>
 
 The acoel _Symsagittifera roscoffensis_ goes a different route: instead of
 keeping just the chloroplasts, it hosts whole living algal cells in its tissues
@@ -200,6 +216,8 @@ https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis
 https://en.wikipedia.org/wiki/Acoela
 
 ### Photosynthetic salamander
+
+<a href="https://commons.wikimedia.org/wiki/File:Spotted_Salamander%2C_Cantley%2C_Quebec.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Spotted_Salamander%2C_Cantley%2C_Quebec.jpg/500px-Spotted_Salamander%2C_Cantley%2C_Quebec.jpg" width="300" alt="Spotted salamander"></a>
 
 Spotted salamander embryos have algae living _inside_ their cells — the only
 known vertebrate with photosynthetic organisms inside its cells. The algae
@@ -244,6 +262,8 @@ https://www.nationalgeographic.com/science/article/one-parasite-to-rule-them-all
 
 ## Immortal jellyfish
 
+<a href="https://commons.wikimedia.org/wiki/File:Turritopsis_dohrnii.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg" width="300" alt="Turritopsis dohrnii medusa"></a>
+
 _Turritopsis dohrnii_ can revert from its adult medusa form back to its juvenile
 polyp stage, essentially restarting its life cycle. It does this by reprogramming
 its own cells (transdifferentiation) — adult cells revert and transform into the
@@ -283,6 +303,8 @@ https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-
 See also https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems
 
 ### Male pregnancy
+
+<a href="https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg/500px-Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg" width="300" alt="Seahorse"></a>
 
 Male seahorses carry and give birth to the young
 
