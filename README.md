@@ -24,16 +24,16 @@ Try our game https://phyloguessr.com to test your knowledge of these!
 - New world vultures and old world vultures are not very closely related, it is convergent evolution https://en.wikipedia.org/wiki/New_World_vulture
 - Seals are more closely related to dogs than to cats, and even more closely related to bears https://www.youtube.com/watch?v=aAOsf004FqQ
 - Shrews are more closely related to cats than to mice (shrews and hedgehogs are in the same order) https://www.youtube.com/shorts/jRPiiXKmZIA
-- The malaria parasite shares a surprising common ancestor with kelp and other algae — it even keeps a non-functional remnant of a chloroplast (the apicoplast), a relic from an ancient ancestor that engulfed an alga https://www.youtube.com/watch?v=4ejoVBcLP4U https://en.wikipedia.org/wiki/Apicoplast
+- The malaria parasite shares a surprising common ancestor with kelp and other algae — it even keeps a non-photosynthetic but still essential remnant of a chloroplast (the apicoplast), a relic from an ancient ancestor that engulfed a red alga https://www.youtube.com/watch?v=4ejoVBcLP4U https://en.wikipedia.org/wiki/Apicoplast
 - Falcons are more closely related to parrots than to hawks or eagles https://en.wikipedia.org/wiki/Falcon#Systematics_and_evolution
 - Crocodiles are more closely related to birds than to lizards (both are archosaurs) https://en.wikipedia.org/wiki/Archosaur
-- Termites are actually a family of cockroaches https://en.wikipedia.org/wiki/Termite#Taxonomy
+- Termites are actually a lineage of cockroaches (nested inside the cockroach family tree) https://en.wikipedia.org/wiki/Termite#Taxonomy
 - Red pandas are not closely related to giant pandas — they're in the weasel/raccoon superfamily https://en.wikipedia.org/wiki/Red_panda
 - Whales evolved from hoofed land mammals and are closely related to hippos https://en.wikipedia.org/wiki/Evolution_of_cetaceans
 
 ### No such thing as a...
 
-- "There is no such thing as a shark" (sharks closer to rays) https://www.nature.com/articles/d41586-026-00594-w
+- "There is no such thing as a shark" (a 2026 preprint suggests most sharks may be closer to rays than to cow sharks and their relatives; not yet settled) https://www.nature.com/articles/d41586-026-00594-w
 - "There is no such thing as a tree" (woody trees are not monophyletic) (https://eukaryotewritesblog.com/2021/05/02/theres-no-such-thing-as-a-tree/) see also https://www.youtube.com/watch?v=j1EXBeBA89w
 - "There is no such thing as a fish" (similar to above) (https://www.businessinsider.com/fish-do-not-exist-2016-8)
 
@@ -43,9 +43,9 @@ Try our game https://phyloguessr.com to test your knowledge of these!
 
 ### Evolutionary hypotheses
 
-- Eukaryotes evolved from giant viruses? https://en.wikipedia.org/wiki/Viral_eukaryogenesis
+- The eukaryotic nucleus evolved from a giant DNA virus? https://en.wikipedia.org/wiki/Viral_eukaryogenesis
 
-### Parent-of-origin effects in citrus
+### Frozen hybrids and clonal seeds in citrus
 
 Nearly all commercial citrus are ancient hybrids of just a few progenitor species
 (pummelo, citron, mandarin, C. micrantha). These hybrid genomes were "frozen"
@@ -53,9 +53,9 @@ because citrus seeds grow clonal embryos from maternal tissue instead of through
 normal sexual reproduction. Most seedlings from a citrus seed are clones of the
 mother.
 
-Adding confusion: chloroplast DNA is maternally inherited, but citrus unusually
-shows paternal inheritance of mitochondrial DNA, so chloroplast, mitochondrial,
-and nuclear phylogenies all give different trees.
+Adding confusion: chloroplast and mitochondrial DNA are inherited from the
+mother (with only trace paternal leakage), so organelle phylogenies trace just
+the maternal line and disagree with trees built from the hybrid nuclear genome.
 
 - https://www.nature.com/articles/nature25447
 - https://www.pnas.org/doi/10.1073/pnas.2206076119
@@ -76,10 +76,12 @@ https://en.wikipedia.org/wiki/Parental_care
 ## Gynandromorphs
 
 Some animals are split male on one side and female on the other — literally half
-and half. This happens when sex chromosomes are distributed unevenly during early
-cell division, so one half of the body develops as male and the other as female.
-It's been documented in birds, butterflies, crustaceans, and insects, and is
-sometimes visible as a striking bilateral split in coloring.
+and half. In insects this happens when sex chromosomes are distributed unevenly
+during early cell division, so one half of the body develops as male and the
+other as female; in birds it is thought to come from an egg with two nuclei that
+are each fertilized. It's been documented in birds, crustaceans, and insects
+such as butterflies, and is sometimes visible as a striking bilateral split in
+coloring.
 
 https://en.wikipedia.org/wiki/Gynandromorph
 https://nautil.us/half-male-half-female-total-animal-234910/
@@ -100,17 +102,18 @@ https://en.wikipedia.org/wiki/X-inactivation
 
 ### Dosage compensation solved differently across species
 
-The problem: males and females have different numbers of X chromosomes, so how
-do you keep gene output balanced? Each lineage evolved a completely different
-solution:
+The problem: males and females have different numbers of X (or Z) chromosomes,
+so how do you keep gene output balanced? Each lineage evolved a completely
+different solution:
 
-- **Mammals**: silence one female X entirely
+- **Placental mammals**: silence most of one female X, chosen at random (some
+  genes escape)
 - **Drosophila**: double the output of the single male X
 - **C. elegans**: halve the output of both hermaphrodite X chromosomes
 - **Marsupials**: always silence the paternal X (not random like placental
   mammals)
-- **Birds**: no known chromosome-wide compensation — males may just tolerate
-  higher expression
+- **Birds**: no known chromosome-wide compensation — males (ZZ) may just
+  tolerate higher expression than females (ZW)
 
 https://en.wikipedia.org/wiki/Dosage_compensation
 
@@ -118,10 +121,12 @@ https://en.wikipedia.org/wiki/Dosage_compensation
 
 ### Large numbers of chromosomes in a butterfly
 
-The Atlas blue butterfly has 448-452 chromosomes — the highest number among
-organisms that haven't simply duplicated their whole genome.
+The Atlas blue butterfly has 229 pairs of chromosomes — the highest number among
+animals that haven't simply duplicated their whole genome. Its close relative
+the common blue has 24 pairs; the chromosomes fragmented rather than duplicated.
 
 https://twitter.com/Jente_O/status/1653469755569782808
+https://www.sanger.ac.uk/news_item/the-tale-of-the-creature-with-the-most-chromosomes/
 
 See also https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count
 
@@ -142,7 +147,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC8081666/
 ### Organisms without mitochondria
 
 Almost all eukaryotes have mitochondria, so finding one without them was a big
-deal. _Monocercomonoides exilis_ is a gut parasite that completely lost its
+deal. _Monocercomonoides exilis_ is a gut microbe of chinchillas that completely lost its
 mitochondria, replacing their essential functions with a system borrowed from
 bacteria. Other organisms like _Giardia_ have heavily reduced remnants, but
 _Monocercomonoides_ appears to have none at all.
@@ -161,8 +166,8 @@ https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html
 
 ### Bdelloid rotifers — animals full of foreign DNA
 
-Bdelloid rotifers are tiny freshwater animals that haven't had sex in millions of
-years. Instead of swapping genes through mating, their genomes are packed with
+Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
+tens of millions of years. Instead of swapping genes through mating, their genomes are packed with
 DNA from bacteria, fungi, and plants — acquired through horizontal gene transfer.
 They may pick up foreign genes when they desiccate and rehydrate, temporarily
 opening up their DNA to outside fragments. Some of these foreign genes are
@@ -178,14 +183,20 @@ https://www.nature.com/articles/nature07817
 Some animals eat algae, digest everything except the chloroplasts, and keep
 those chloroplasts functional inside their own cells — literally retaining
 another organism's photosynthetic machinery. The sea slug _Elysia chlorotica_
-can survive for months on sunlight after a single algal meal this way. Some
-acoels (e.g. _Symsagittifera reesei_) similarly retain algal chloroplasts and
-can live partly on sunlight. Acoels are themselves an oddity — long lumped in
-with flatworms, they're actually one of the earliest branching groups of
-bilaterally symmetric animals.
+can survive for months on sunlight after a single algal meal this way.
 
 https://en.wikipedia.org/wiki/Kleptoplasty
 https://en.wikipedia.org/wiki/Elysia_chlorotica
+
+### Solar-powered worms
+
+The acoel _Symsagittifera roscoffensis_ goes a different route: instead of
+keeping just the chloroplasts, it hosts whole living algal cells in its tissues
+and cannot survive without them. Acoels are themselves an oddity — long lumped
+in with flatworms, they may be one of the earliest branching groups of
+bilaterally symmetric animals.
+
+https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis
 https://en.wikipedia.org/wiki/Acoela
 
 ### Photosynthetic salamander
@@ -201,7 +212,7 @@ https://www.nature.com/articles/news.2010.384
 
 Myxozoans are cnidarians (jellyfish relatives) that evolved into tiny parasites,
 losing nearly everything that makes an animal recognizable — no gut, no nervous
-system, no muscles. Some are just a handful of cells. They were classified as
+system, and in most species no muscles. Some are just a handful of cells. They were classified as
 protists for over a century before molecular evidence revealed they were animals
 all along.
 
@@ -210,8 +221,8 @@ https://www.smithsonianmag.com/smart-news/parasite-really-micro-jellyfish-180957
 
 ## Octopus RNA editing
 
-Most animals rely on DNA mutations for genetic variation. Cephalopods (octopuses,
-squid, cuttlefish) instead extensively edit their RNA after transcription,
+Most animals rely on DNA mutations for genetic variation. Coleoid cephalopods
+(octopuses, squid, cuttlefish) also extensively edit their RNA after transcription,
 rewriting genetic instructions on the fly. This may help them adapt to
 temperature changes rapidly but appears to come at the cost of slower DNA-level
 evolution.
@@ -309,10 +320,10 @@ Examples:
 
 - **Aphids**: the X chromosome consistently moves to the larger daughter cell
   during sperm production (spermatogenesis), ensuring all offspring are female
-- **Butterflies (ZZ/Z0 type, e.g. Taleporia tubulosa)**: Z chromosome
+- **Moths (ZZ/Z0 type, e.g. Talaeporia tubulosa)**: Z chromosome
   segregation is influenced by temperature and maternal age
-- **Butterflies (ZZ/ZW type)**: the W chromosome always enters the egg cell,
-  resulting exclusively in female offspring
+- **Butterflies and moths (ZZ/ZW type)**: in some species the W chromosome
+  preferentially enters the egg cell, skewing broods toward females
 - **Flowering plants (e.g. maize K10 chromosome)**: K10 is an abnormal version
   of chromosome 10 that cheats during meiosis — it hijacks the cell division
   machinery so it ends up in the egg cell ~70% of the time instead of 50%
@@ -364,9 +375,10 @@ http://www.wiringthebrain.com/2018/07/calibrating-scientific-skepticism-wider.ht
 
 ### Arc — a virus gene co-opted for neuron communication
 
-Arc is a brain gene essential for memory that evolved from an ancient virus. Its
-protein assembles into virus-like shells, packages its own RNA, and ships it
-between neurons. In fruit flies, a related gene (dArc1) does the same thing —
+Arc is a brain gene essential for memory that evolved from an ancient
+retrotransposon, a relative of retroviruses. Its protein assembles into
+virus-like shells, packages its own RNA, and ships it between neurons. In fruit
+flies, an independently captured gene (dArc1) does the same thing —
 your neurons are literally sending each other virus-like packages to communicate.
 
 https://www.cell.com/cell/fulltext/S0092-8674(17)31504-0
