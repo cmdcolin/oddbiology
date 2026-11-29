@@ -1,9 +1,11 @@
 # oddbiology
 
-See also [oddgenes](https://github.com/cmdcolin/oddgenes)
+See also [oddgenes](https://github.com/cmdcolin/oddgenes) and
+[oddbioinformatics](https://github.com/cmdcolin/oddbioinformatics)
 
 This repo covers weird biology in general — things that don't entirely fit into
-oddgenes (which focuses on gene annotations and bioinformatics assumptions).
+oddgenes (which focuses on biology that breaks bioinformatics assumptions) or
+oddbioinformatics (quirks in file formats, reference genomes and alignment).
 
 Please feel free to make PRs for more stuff!
 
