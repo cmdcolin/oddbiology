@@ -71,13 +71,13 @@ Try our game [(PhyloGuessr)](https://phyloguessr.com) to test your knowledge of 
 
 Nearly all citrus you can buy (oranges, lemons, limes, grapefruit) are crosses
 between a handful of wild ancestors: pummelo, citron, mandarin and C. micrantha,
-a small wild citrus from the Philippines. Many of these crosses are ancient
-but have barely changed, thanks to an odd trick in citrus seeds. A citrus seed
-often holds several baby plants. Usually one comes from pollen fertilizing an
-egg, but the others sprout directly from the mother tree's own cells, with no
-father involved, and these tend to crowd out the fertilized one. So most
-seedlings are clones of the mother, and a hybrid can be copied unchanged for
-generation after generation.
+a small wild citrus from the Philippines. Many of these crosses are ancient but
+have barely changed, thanks to an odd trick in citrus seeds. A citrus seed often
+holds several baby plants (embryos). Usually one comes from pollen fertilizing
+an egg, but the others sprout directly from the mother tree's own cells, with no
+father involved (nucellar embryony), and these tend to crowd out the fertilized
+one. So most seedlings are clones of the mother, and a hybrid can be copied
+unchanged for generation after generation.
 
 Growers copy citrus another way too: grafting, where a branch cut from a chosen
 tree is joined onto the roots of another so it grows as part of that tree. Every
@@ -87,9 +87,9 @@ tree that sprouted a seedless branch in Brazil in the 1800s.
 Their hybrid origins also muddle citrus family trees. Chloroplasts and
 mitochondria, the parts of the cell that capture and release energy, carry their
 own small genomes, and these pass down almost entirely through the mother. A
-family tree built from that DNA follows only the mother's side, so it often
-disagrees with a tree built from the main genome in the nucleus, which mixes
-both parents.
+family tree (phylogeny) built from that DNA follows only the mother's side, so
+it often disagrees with a tree built from the main genome in the nucleus (the
+nuclear genome), which mixes both parents.
 
 - [(Wu et al. 2018)](https://www.nature.com/articles/nature25447)
 - [(Wang et al. 2022)](https://www.pnas.org/doi/10.1073/pnas.2206076119)
@@ -251,9 +251,9 @@ can survive for months on sunlight after a single algal meal this way.
 The acoel _Symsagittifera roscoffensis_ goes a different route: instead of
 keeping just the chloroplasts, it hosts whole living algal cells in its tissues
 and cannot survive without them. Acoels are themselves an oddity — long lumped
-in with flatworms, they may be one of the earliest branching groups of
-animals with matching left and right sides, the group that includes nearly all
-animals.
+in with flatworms, they may be one of the earliest branching groups of animals
+with matching left and right sides (bilaterians), the group that includes nearly
+all animals.
 
 [(Symsagittifera roscoffensis)](https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis)
 [(Acoela)](https://en.wikipedia.org/wiki/Acoela)
@@ -288,8 +288,8 @@ There are other types of asexual reproduction as well
 
 The marbled crayfish was first noticed in the German aquarium trade in 1995 and
 has no known wild population of origin. Every individual is a female with three
-sets of chromosomes that clones herself, and released pets have founded invasive
-populations.
+sets of chromosomes (triploid) that clones herself, and released pets have
+founded invasive populations.
 
 [(Marbled crayfish)](https://en.wikipedia.org/wiki/Marbled_crayfish)
 
@@ -334,11 +334,11 @@ Male seahorses carry and give birth to the young
 
 <a href="https://commons.wikimedia.org/wiki/File:Ceratias_holboelli.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ceratias_holboelli.jpg/500px-Ceratias_holboelli.jpg" width="300" alt="Drawing of a female deep-sea anglerfish, Ceratias holboelli"></a>
 
-In some deep-sea anglerfish the tiny male bites onto a female and fuses with
-her permanently, sharing her bloodstream. A body would normally reject that
-like a mismatched transplant; these species have lost key genes of the immune
-system's targeted defenses, including ones needed to make effective antibodies
-and to build the receptors T cells use to spot foreign tissue.
+In some deep-sea anglerfish the tiny male bites onto a female and fuses with her
+permanently, sharing her bloodstream. A body would normally reject that like a
+mismatched transplant; these species have lost key genes of the immune system's
+targeted defenses (adaptive immunity), including ones needed to make effective
+antibodies and to build the receptors T cells use to spot foreign tissue.
 
 [(Anglerfish)](https://en.wikipedia.org/wiki/Anglerfish#Reproduction)
 [(Swann et al. 2020)](https://pubmed.ncbi.nlm.nih.gov/32732279/)
@@ -430,11 +430,11 @@ See also [(List of organisms by chromosome count)](https://en.wikipedia.org/wiki
 ### Chromosome number
 
 The jack jumper ant _Myrmecia pilosula_ has a single pair of chromosomes, and
-males, which grow from unfertilized eggs, have just one chromosome. The Indian
-muntjac, a small deer, has the fewest of any mammal: 6 in females and 7 in
-males, after repeated chromosome fusions. At the other end, the adder's-tongue
-fern _Ophioglossum reticulatum_ is reported to have up to 720 pairs, hundreds of
-times more than the ant
+males, which grow from unfertilized eggs, have just one chromosome (they are
+haploid). The Indian muntjac, a small deer, has the fewest of any mammal: 6 in
+females and 7 in males, after repeated chromosome fusions. At the other end, the
+adder's-tongue fern _Ophioglossum reticulatum_ is reported to have up to 720
+pairs, hundreds of times more than the ant
 [(List of organisms by chromosome count)](https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count)
 
 ### Human chromosome 2 is two ape chromosomes fused
@@ -453,8 +453,9 @@ Ploidy is the number of complete chromosome sets in a cell. Humans are diploid,
 with two sets.
 
 Wikipedia's table of ploidy levels runs from haploid, one set (male European
-fire ants), through the familiar seedless watermelons with three sets and wheat
-with six, out to tetratetracontaploid — forty-four sets — in black mulberry
+fire ants), through the familiar seedless watermelons with three sets (triploid)
+and wheat with six (hexaploid), out to tetratetracontaploid — forty-four sets —
+in black mulberry
 [(Polyploidy)](https://en.wikipedia.org/wiki/Polyploidy#Types)
 
 ### Throwing away a fifth of the genome
@@ -589,8 +590,9 @@ Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
 tens of millions of years. Instead of swapping genes through mating, their
 genomes are packed with DNA from bacteria, fungi, and plants — acquired through
 horizontal gene transfer. They may pick up foreign genes when they dry out and
-revive, which breaks their DNA and may open it up to outside fragments. Some of
-these foreign genes are functional and help them survive.
+revive (desiccation and rehydration), which breaks their DNA and may open it up
+to outside fragments. Some of these foreign genes are functional and help them
+survive.
 
 [(Bdelloid rotifer)](https://en.wikipedia.org/wiki/Bdelloid_rotifer)
 [(Gladyshev et al. 2008)](https://doi.org/10.1126/science.1156407)
@@ -673,8 +675,8 @@ lineages independently captured different retroviruses for this purpose.
 British peppered moths turned black during the Industrial Revolution, as soot
 darkened the trees they rest on. The black form traces to a single jumping gene
 (transposable element) that landed inside the cortex gene, in a stretch that
-does not code for protein. It makes the moth produce more cortex without
-changing the protein itself
+does not code for protein (an intron). It makes the moth produce more cortex
+(raises its expression) without changing the protein itself
 [(Hof et al. 2016)](https://www.nature.com/articles/nature17951)
 
 ### LINE1 important for embryonic development
@@ -689,9 +691,10 @@ turns out to be needed for normal development.
 
 Elephants carry many copies of the LIF gene, most of them pseudogenes, broken
 copies that no longer work. One of them, LIF6, came back to life: p53, the
-cell's damage alarm, switches it on, and it kills damaged cells. This "zombie
-gene" may help explain why such a large animal gets so little cancer. Elephants
-also carry about 20 copies of TP53, the gene for p53, where humans have one
+cell's damage alarm (a tumor suppressor), switches it on, and it kills damaged
+cells. This "zombie gene" may help explain why such a large animal gets so
+little cancer. Elephants also carry about 20 copies of TP53, the gene for p53,
+where humans have one
 
 [(Vazquez et al. 2018)](<https://www.cell.com/cell-reports/fulltext/S2211-1247(18)31145-8>)
 
