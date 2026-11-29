@@ -69,15 +69,27 @@ Try our game [(PhyloGuessr)](https://phyloguessr.com) to test your knowledge of 
 
 ### Frozen hybrids and clonal seeds in citrus
 
-Nearly all commercial citrus are ancient hybrids of just a few progenitor species
-(pummelo, citron, mandarin, C. micrantha). These hybrid genomes were "frozen"
-because citrus seeds grow clonal embryos from maternal tissue instead of through
-normal sexual reproduction. Most seedlings from a citrus seed are clones of the
-mother.
+Nearly all citrus you can buy (oranges, lemons, limes, grapefruit) are crosses
+between a handful of wild ancestors: pummelo, citron, mandarin and C. micrantha,
+a small wild citrus from the Philippines. Many of these crosses are ancient
+but have barely changed, thanks to an odd trick in citrus seeds. A citrus seed
+often holds several baby plants. Usually one comes from pollen fertilizing an
+egg, but the others sprout directly from the mother tree's own cells, with no
+father involved, and these tend to crowd out the fertilized one. So most
+seedlings are clones of the mother, and a hybrid can be copied unchanged for
+generation after generation.
 
-Adding confusion: chloroplast and mitochondrial DNA are inherited from the
-mother (with only trace paternal leakage), so organelle phylogenies trace just
-the maternal line and disagree with trees built from the hybrid nuclear genome.
+Growers copy citrus another way too: grafting, where a branch cut from a chosen
+tree is joined onto the roots of another so it grows as part of that tree. Every
+navel orange tree, which has no seeds, comes from grafts going back to a single
+tree that sprouted a seedless branch in Brazil in the 1800s.
+
+Their hybrid origins also muddle citrus family trees. Chloroplasts and
+mitochondria, the parts of the cell that capture and release energy, carry their
+own small genomes, and these pass down almost entirely through the mother. A
+family tree built from that DNA follows only the mother's side, so it often
+disagrees with a tree built from the main genome in the nucleus, which mixes
+both parents.
 
 - [(Wu et al. 2018)](https://www.nature.com/articles/nature25447)
 - [(Wang et al. 2022)](https://www.pnas.org/doi/10.1073/pnas.2206076119)
@@ -112,10 +124,10 @@ revealed they were animals all along.
 
 <a href="https://commons.wikimedia.org/wiki/File:Turritopsis_dohrnii.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg" width="300" alt="Turritopsis dohrnii medusa"></a>
 
-_Turritopsis dohrnii_ can revert from its adult medusa form back to its juvenile
-polyp stage, essentially restarting its life cycle. It does this by reprogramming
-its own cells (transdifferentiation) — adult cells revert and transform into the
-cell types needed to rebuild a juvenile body.
+_Turritopsis dohrnii_ can turn from an adult jellyfish, the swimming bell
+(medusa), back into a juvenile polyp, a small stalk attached to a surface, and
+start its life over. Its adult cells change into the cell types needed to
+rebuild the juvenile body, a process called transdifferentiation.
 
 [(Turritopsis dohrnii)](https://en.wikipedia.org/wiki/Turritopsis_dohrnii)
 [(Natural History Museum)](https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html)
@@ -176,11 +188,12 @@ cells in the world.
 
 ### Organisms without mitochondria
 
-Almost all eukaryotes have mitochondria, so finding one without them was a big
-deal. _Monocercomonoides exilis_ is a gut microbe of chinchillas that completely
-lost its mitochondria, replacing their essential functions with a system
-borrowed from bacteria. Other organisms like _Giardia_ have heavily reduced remnants, but
-_Monocercomonoides_ appears to have none at all.
+Almost all eukaryotes (organisms whose cells have a nucleus) have mitochondria,
+so finding one without them was a big deal. _Monocercomonoides exilis_ is a gut
+microbe of chinchillas that completely lost its mitochondria, replacing their
+essential functions with a system borrowed from bacteria. Other organisms like
+_Giardia_ have heavily reduced remnants, but _Monocercomonoides_ appears to have
+none at all.
 
 [(Monocercomonoides)](https://en.wikipedia.org/wiki/Monocercomonoides)
 [(Karnkowska et al. 2016)](<https://www.cell.com/current-biology/fulltext/S0960-9822(16)30263-9>)
@@ -198,10 +211,11 @@ in a single ancient event. It has happened again since.
 
 ### The nitroplast
 
-The marine alga _Braarudosphaera bigelowii_ carries a former cyanobacterium,
-UCYN-A, that fixes nitrogen for it. In 2024 it was reclassified as an organelle,
-the first known that fixes nitrogen: it divides in step with the host cell and
-imports proteins made by the host.
+The marine alga _Braarudosphaera bigelowii_ carries UCYN-A, a descendant of a
+cyanobacterium (a photosynthetic bacterium). UCYN-A fixes nitrogen for the alga,
+turning nitrogen gas into a form living things can use. In 2024 it was
+reclassified as an organelle, the first known that fixes nitrogen: it divides in
+step with the host cell and imports proteins made by the host.
 
 [(Nitroplast)](https://en.wikipedia.org/wiki/Nitroplast)
 [(UC Santa Cruz News)](https://news.ucsc.edu/2024/04/nitrogen-fixing-organelle/)
@@ -238,7 +252,8 @@ The acoel _Symsagittifera roscoffensis_ goes a different route: instead of
 keeping just the chloroplasts, it hosts whole living algal cells in its tissues
 and cannot survive without them. Acoels are themselves an oddity — long lumped
 in with flatworms, they may be one of the earliest branching groups of
-bilaterally symmetric animals.
+animals with matching left and right sides, the group that includes nearly all
+animals.
 
 [(Symsagittifera roscoffensis)](https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis)
 [(Acoela)](https://en.wikipedia.org/wiki/Acoela)
@@ -272,8 +287,9 @@ There are other types of asexual reproduction as well
 <a href="https://commons.wikimedia.org/wiki/File:Procambarus_fallax_forma_virginalis.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Procambarus_fallax_forma_virginalis.jpg/500px-Procambarus_fallax_forma_virginalis.jpg" width="300" alt="Marbled crayfish in an aquarium"></a>
 
 The marbled crayfish was first noticed in the German aquarium trade in 1995 and
-has no known wild population of origin. Every individual is a triploid female
-that clones herself, and released pets have founded invasive populations.
+has no known wild population of origin. Every individual is a female with three
+sets of chromosomes that clones herself, and released pets have founded invasive
+populations.
 
 [(Marbled crayfish)](https://en.wikipedia.org/wiki/Marbled_crayfish)
 
@@ -320,8 +336,9 @@ Male seahorses carry and give birth to the young
 
 In some deep-sea anglerfish the tiny male bites onto a female and fuses with
 her permanently, sharing her bloodstream. A body would normally reject that
-like a mismatched transplant; these species have lost key adaptive immunity
-genes, including ones needed to mature antibodies and build T-cell receptors.
+like a mismatched transplant; these species have lost key genes of the immune
+system's targeted defenses, including ones needed to make effective antibodies
+and to build the receptors T cells use to spot foreign tissue.
 
 [(Anglerfish)](https://en.wikipedia.org/wiki/Anglerfish#Reproduction)
 [(Swann et al. 2020)](https://pubmed.ncbi.nlm.nih.gov/32732279/)
@@ -367,8 +384,9 @@ coloring.
 
 Female placental mammals are genetic mosaics: each cell randomly inactivates one X
 chromosome early in development, and all descendant cells keep the same X
-silenced. In calico cats, X-linked coat color genes on different parental X
-chromosomes produce patches of orange and black fur, making the mosaicism
+silenced. In calico cats, a coat color gene sits on the X. When a cat's two X
+chromosomes carry different versions, one for orange and one for black, each
+patch of fur shows whichever X is switched on there, making the mosaic
 directly visible. This is why calico cats are almost always female — males (XY)
 have only one X, so no mosaicism occurs.
 
@@ -377,14 +395,16 @@ have only one X, so no mosaicism occurs.
 
 ### Dosage compensation solved differently across species
 
-The problem: males and females have different numbers of X (or Z) chromosomes,
-so how do you keep gene output balanced? Each lineage evolved a completely
+The problem: males and females have different numbers of sex chromosomes (X in
+mammals and flies; Z in birds, where males are ZZ and females ZW), so how do
+you keep gene output balanced? Each lineage evolved a completely
 different solution:
 
 - **Placental mammals**: silence most of one female X, chosen at random (some
   genes escape)
-- **Drosophila**: double the output of the single male X
-- **C. elegans**: halve the output of both hermaphrodite X chromosomes
+- **Fruit flies (Drosophila)**: double the output of the single male X
+- **Nematode worms (C. elegans)**: halve the output of both hermaphrodite X
+  chromosomes
 - **Marsupials**: always silence the paternal X (not random like placental
   mammals)
 - **Birds**: no known chromosome-wide compensation — males (ZZ) may just
@@ -409,29 +429,32 @@ See also [(List of organisms by chromosome count)](https://en.wikipedia.org/wiki
 
 ### Chromosome number
 
-The jack jumper ant Myrmecia pilosula has a single pair of chromosomes, so
-males, being haploid, have one. The Indian muntjac has the fewest of any mammal,
-2n = 6 in females and 7 in males, after repeated chromosome fusions. At the
-other end, the adder's-tongue fern Ophioglossum reticulatum is reported at up to
-n = 720, three orders of magnitude more than the ant
+The jack jumper ant _Myrmecia pilosula_ has a single pair of chromosomes, and
+males, which grow from unfertilized eggs, have just one chromosome. The Indian
+muntjac, a small deer, has the fewest of any mammal: 6 in females and 7 in
+males, after repeated chromosome fusions. At the other end, the adder's-tongue
+fern _Ophioglossum reticulatum_ is reported to have up to 720 pairs, hundreds of
+times more than the ant
 [(List of organisms by chromosome count)](https://en.wikipedia.org/wiki/List_of_organisms_by_chromosome_count)
 
 ### Human chromosome 2 is two ape chromosomes fused
 
-Great apes have 24 chromosome pairs and humans have 23, because human chromosome
-2 is a head-to-head fusion of two ancestral chromosomes, chimpanzee 2A and 2B.
-The fusion point at 2q13 still holds inverted telomere repeats in the middle of
-the chromosome, and the ancestral second centromere survives as a vestigial one
-around 2q21-q22 [(Chromosome 2)](https://en.wikipedia.org/wiki/Chromosome_2)
+Other great apes have 24 chromosome pairs and humans have 23, because human
+chromosome 2 formed when two ancestral chromosomes (matching chimpanzee 2A and
+2B) fused end to end. At the join, a spot called 2q13, the protective caps
+(telomeres) that normally sit only at chromosome tips are still there, facing
+each other in the middle. The second chromosome's centromere, the pinch point
+that pulls a chromosome apart during cell division, survives as an inactive
+remnant around 2q21-q22 [(Chromosome 2)](https://en.wikipedia.org/wiki/Chromosome_2)
 
 ### Range of ploidy
 
 Ploidy is the number of complete chromosome sets in a cell. Humans are diploid,
 with two sets.
 
-Wikipedia's table of ploidy levels runs from haploid (male European fire ants)
-through the familiar triploid seedless watermelons and hexaploid wheat, out to
-tetratetracontaploid — forty-four sets — in black mulberry
+Wikipedia's table of ploidy levels runs from haploid, one set (male European
+fire ants), through the familiar seedless watermelons with three sets and wheat
+with six, out to tetratetracontaploid — forty-four sets — in black mulberry
 [(Polyploidy)](https://en.wikipedia.org/wiki/Polyploidy#Types)
 
 ### Throwing away a fifth of the genome
@@ -450,8 +473,8 @@ the full genome.
 
 Male platypus has five X and five Y chromosomes. Some of those sex chromosomes
 are more similar to bird chromosomes than to other mammal sex chromosomes. The
-platypus also lacks the usual mammalian sex-determining gene (SRY); a Y-linked
-copy of a different gene (AMH) is the leading candidate instead.
+platypus also lacks the usual mammalian sex-determining gene (SRY); a copy of a
+different gene (AMH) on a Y chromosome is the leading candidate instead.
 
 [(Platypus)](https://en.wikipedia.org/wiki/Platypus#Evolution)
 
@@ -478,10 +501,10 @@ single-celled alga has 7
 ### Octopus RNA editing
 
 Most animals rely on DNA mutations for genetic variation. Coleoid cephalopods
-(octopuses, squid, cuttlefish) also extensively edit their RNA after
-transcription, rewriting genetic instructions on the fly. This may help them adapt to
-temperature changes rapidly but appears to come at the cost of slower DNA-level
-evolution.
+(octopuses, squid, cuttlefish) also heavily edit their RNA, the working copies
+made from genes, rewriting genetic instructions on the fly. This may help them
+adapt to temperature changes rapidly but appears to come at the cost of slower
+DNA-level evolution.
 
 [(RNA editing)](https://en.wikipedia.org/wiki/RNA_editing#In_cephalopods)
 [(Liscovitch-Brauer et al. 2017)](<https://www.cell.com/cell/fulltext/S0092-8674(17)30340-6>)
@@ -500,15 +523,16 @@ Examples:
 
 - **Aphids**: the X chromosome consistently moves to the larger daughter cell
   during sperm production (spermatogenesis), ensuring all offspring are female
-- **Moths (ZZ/Z0 type, e.g. Talaeporia tubulosa)**: Z chromosome
-  segregation is influenced by temperature and maternal age
-- **Butterflies (ZZ/ZW type, e.g. Danaus and Acraea)**: some females produce
-  only daughters, which was attributed to the W chromosome always entering the
-  egg cell. Later work traced these all-female broods to male-killing bacteria
-  such as _Wolbachia_ and _Spiroplasma_
+- **Moths with ZZ males and Z0 females (e.g. Talaeporia tubulosa)**: Z
+  chromosome segregation is influenced by temperature and maternal age
+- **Butterflies with ZZ males and ZW females (e.g. Danaus and Acraea)**: some
+  females produce only daughters, which was attributed to the W chromosome
+  always entering the egg cell. Later work traced these all-female broods to
+  male-killing bacteria such as _Wolbachia_ and _Spiroplasma_
 - **Flowering plants (e.g. maize K10 chromosome)**: K10 is an abnormal version
-  of chromosome 10 that cheats during meiosis — it hijacks the cell division
-  machinery so it ends up in the egg cell ~70% of the time instead of 50%
+  of chromosome 10 that cheats during meiosis (the cell division that makes eggs
+  and sperm) — it hijacks the cell division machinery so it ends up in the egg
+  cell ~70% of the time instead of 50%
 - **Scale insects**: males are parahaploid — they have both parents'
   chromosomes, but only the mother's are switched on and passed to offspring
 - **B chromosomes in plants (e.g. Lilium callosum)**: B chromosomes are extra
@@ -517,7 +541,8 @@ Examples:
   reaches the egg cell ~80% of the time
 - **Drosophila segregation distorters**: selfish chromosomes in fruit flies
   hijack a sperm quality-control checkpoint to destroy sperm that lack the
-  selfish chromosome — independently evolved in multiple species using the same trick
+  selfish chromosome — independently evolved in multiple species using the same
+  trick
 
 [(Ridges et al. 2026)](https://www.nature.com/articles/s41467-025-68254-7)
 
@@ -545,7 +570,7 @@ division, altering traits with no DNA change involved.
 
 Chemical modifications on top of DNA can be passed down across generations
 without changing the DNA sequence itself. The idea that experiences like famine
-can affect descendants garners much attention. Evidence exists in plants,
+can affect descendants gets a lot of attention. Evidence exists in plants,
 C. elegans, and some mammalian contexts, though the extent in humans remains
 debated.
 
@@ -563,10 +588,9 @@ There are skeptics also
 Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
 tens of millions of years. Instead of swapping genes through mating, their
 genomes are packed with DNA from bacteria, fungi, and plants — acquired through
-horizontal gene transfer.
-They may pick up foreign genes when they desiccate and rehydrate, temporarily
-opening up their DNA to outside fragments. Some of these foreign genes are
-functional and help them survive.
+horizontal gene transfer. They may pick up foreign genes when they dry out and
+revive, which breaks their DNA and may open it up to outside fragments. Some of
+these foreign genes are functional and help them survive.
 
 [(Bdelloid rotifer)](https://en.wikipedia.org/wiki/Bdelloid_rotifer)
 [(Gladyshev et al. 2008)](https://doi.org/10.1126/science.1156407)
@@ -574,10 +598,11 @@ functional and help them survive.
 ### A bacterial gene in the coffee berry borer beetle
 
 Horizontal gene transfer moves a gene from one species into another, instead of
-from parent to offspring. In a possible adaptive transfer from bacteria to a
-eukaryote, the coffee berry borer beetle appears to have acquired a bacterial
-gene. To work in the beetle the gene gained a poly-A tail and lost the
-Shine-Dalgarno sequence, the ribosome binding site of bacterial mRNAs
+from parent to offspring. The coffee berry borer beetle appears to have picked
+up a bacterial gene that may help it digest coffee beans. To work in the beetle
+the gene took on animal features: its RNA copies gained a poly-A tail, the
+string of A's that animal and plant cells add to their messages, and lost the
+Shine-Dalgarno sequence that bacteria use to start reading a message
 
 [(Acuña et al. 2012)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/)
 
@@ -585,7 +610,8 @@ also [(Kominek et al. 2019)](<https://www.cell.com/cell/fulltext/S0092-8674(19)3
 
 ### Cross-species BovB transposon transfers
 
-BovB is a transposon found in cattle, snakes, lizards and a scattering of other
+BovB is a transposon, a stretch of DNA that copies itself around the genome,
+found in cattle, snakes, lizards and a scattering of other
 animals whose family tree does not match its own, so it must have jumped
 between them, possibly carried by ticks. BovB and the sequences derived from it
 make up about a quarter of the cow genome.
@@ -644,25 +670,28 @@ lineages independently captured different retroviruses for this purpose.
 
 ### A transposon in an intron made the peppered moth black
 
-The industrial melanism that turned British peppered moths black during the
-Industrial Revolution traces to a single transposable element inserted into the
-first intron of the cortex gene. The insertion raises cortex expression and
-leaves the protein sequence unchanged
+British peppered moths turned black during the Industrial Revolution, as soot
+darkened the trees they rest on. The black form traces to a single jumping gene
+(transposable element) that landed inside the cortex gene, in a stretch that
+does not code for protein. It makes the moth produce more cortex without
+changing the protein itself
 [(Hof et al. 2016)](https://www.nature.com/articles/nature17951)
 
 ### LINE1 important for embryonic development
 
-The host normally silences LINE1 elements, but LINE1 transcription turns out to
-matter for embryonic development.
+LINE1 elements are jumping genes that make up about 17% of the human genome.
+Cells normally keep them switched off, but in early mouse embryos LINE1 activity
+turns out to be needed for normal development.
 
 [(UCSF News)](https://www.ucsf.edu/news/2018/06/410781/not-junk-jumping-gene-critical-early-embryo)
 
 ### A pseudogene that can protect against cancer in Elephants
 
-Elephants carry many LIF copies, most of them pseudogenes. One of them, LIF6, is
-switched back on by p53 and kills damaged cells — a "zombie gene" that may help
-explain why such a large animal gets so little cancer. Elephants also carry
-about 20 copies of the tumor suppressor TP53, where humans have one
+Elephants carry many copies of the LIF gene, most of them pseudogenes, broken
+copies that no longer work. One of them, LIF6, came back to life: p53, the
+cell's damage alarm, switches it on, and it kills damaged cells. This "zombie
+gene" may help explain why such a large animal gets so little cancer. Elephants
+also carry about 20 copies of TP53, the gene for p53, where humans have one
 
 [(Vazquez et al. 2018)](<https://www.cell.com/cell-reports/fulltext/S2211-1247(18)31145-8>)
 
