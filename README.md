@@ -7,6 +7,21 @@ oddgenes (which focuses on gene annotations and bioinformatics assumptions).
 
 Please feel free to make PRs for more stuff!
 
+## Contents
+
+- [Evolution](#evolution)
+- [Odd organisms](#odd-organisms)
+- [Cells](#cells)
+- [New organelles](#new-organelles)
+- [Photosynthetic animals](#photosynthetic-animals)
+- [Sex and reproduction](#sex-and-reproduction)
+- [Dosage compensation and mosaicism](#dosage-compensation-and-mosaicism)
+- [Genomes](#genomes)
+- [Non-random segregation of chromosomes](#non-random-segregation-of-chromosomes)
+- [Inheritance without DNA](#inheritance-without-dna)
+- [Horizontal gene transfer](#horizontal-gene-transfer)
+- [Viruses, transposons and pseudogenes](#viruses-transposons-and-pseudogenes)
+
 ## Evolution
 
 ### Odd evolutionary relationships
@@ -66,18 +81,250 @@ the maternal line and disagree with trees built from the hybrid nuclear genome.
 - https://academic.oup.com/nsr/article/9/10/nwac114/6608370
 - https://www.nature.com/articles/s41467-021-24653-0
 
-## Convergent evolution examples
+### Convergent evolution examples
 
 https://en.wikipedia.org/wiki/List_of_examples_of_convergent_evolution
 
-### Parenting
+#### Parenting
 
 The concept of 'parental care' evolved independently in many lineages through
 convergent evolution
 
 https://en.wikipedia.org/wiki/Parental_care
 
-## Gynandromorphs
+## Odd organisms
+
+### Myxozoa — animals that became microscopic parasites
+
+Myxozoans are cnidarians (jellyfish relatives) that evolved into tiny parasites,
+losing nearly everything that makes an animal recognizable — no gut, no nervous
+system, and in most species no muscles. Some are just a handful of cells. They
+were classified as protists for over a century before molecular evidence
+revealed they were animals all along.
+
+https://en.wikipedia.org/wiki/Myxozoa
+https://www.smithsonianmag.com/smart-news/parasite-really-micro-jellyfish-180957326/
+
+### Immortal jellyfish
+
+<a href="https://commons.wikimedia.org/wiki/File:Turritopsis_dohrnii.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg" width="300" alt="Turritopsis dohrnii medusa"></a>
+
+_Turritopsis dohrnii_ can revert from its adult medusa form back to its juvenile
+polyp stage, essentially restarting its life cycle. It does this by reprogramming
+its own cells (transdifferentiation) — adult cells revert and transform into the
+cell types needed to rebuild a juvenile body.
+
+https://en.wikipedia.org/wiki/Turritopsis_dohrnii
+https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html
+
+### Wolbachia — the most successful parasite on earth
+
+_Wolbachia_ is a bacterium that infects an estimated 40-60% of all insect
+species. It manipulates host reproduction in wild ways: killing males, turning
+genetic males into females, enabling females to reproduce without mating, or
+making the sperm of infected males lethal to the eggs of uninfected females. It
+spreads by being passed from mother to offspring and has become so integrated
+that some species can no longer survive without it.
+
+https://en.wikipedia.org/wiki/Wolbachia
+https://www.nationalgeographic.com/science/article/one-parasite-to-rule-them-all-wolbachia-protects-against-mosquito-borne-diseases
+
+### Transmissible cancers
+
+A few cancers have escaped the animal they arose in and spread as parasites.
+Canine transmissible venereal tumor is a single dog's cell lineage that has
+been passing between dogs for thousands of years, the oldest known cell line
+still growing. Tasmanian devils have a facial tumor that spreads by biting, and
+clam cancers drift through seawater and have even jumped between species.
+
+https://en.wikipedia.org/wiki/Clonally_transmissible_cancer
+https://www.nature.com/articles/nature18599
+https://en.wikipedia.org/wiki/Canine_transmissible_venereal_tumor
+
+## Cells
+
+### Multiple-fission cell division
+
+Dental plaque bacteria elongate and then split into 3-14 cells in a single cell
+division
+
+https://www.sciencealert.com/bacteria-in-your-mouth-reproduce-in-a-strange-rare-way-scientists-discover
+
+More info https://en.wikipedia.org/wiki/Fission_(biology)#Multiple_fission
+
+### A bacterium you can see without a microscope
+
+<a href="https://commons.wikimedia.org/wiki/File:Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg/500px-Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg" width="300" alt="Micrographs of a Thiomargarita magnifica filament"></a>
+
+_Thiomargarita magnifica_, found on sunken mangrove leaves in Guadeloupe, is a
+single bacterial cell about 1 cm long, and some reach 2 cm.
+
+https://en.wikipedia.org/wiki/Thiomargarita_magnifica
+
+### A seaweed that is one cell
+
+<a href="https://commons.wikimedia.org/wiki/File:Caulerpa_prolifera.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Caulerpa_prolifera.JPG/500px-Caulerpa_prolifera.JPG" width="300" alt="Caulerpa prolifera fronds"></a>
+
+_Caulerpa_ seaweeds grow fronds, stems and root-like holdfasts, yet the whole
+alga is a single cell with many nuclei. They are among the largest single
+cells in the world.
+
+https://en.wikipedia.org/wiki/Caulerpa
+
+## New organelles
+
+Mitochondria and chloroplasts began as bacteria living inside other cells, each
+in a single ancient event. It has happened again since.
+
+### The nitroplast
+
+The marine alga _Braarudosphaera bigelowii_ carries a former cyanobacterium,
+UCYN-A, that fixes nitrogen for it. In 2024 it was reclassified as an organelle,
+the first known that fixes nitrogen: it divides in step with the host cell and
+imports proteins made by the host.
+
+https://en.wikipedia.org/wiki/Nitroplast
+https://news.ucsc.edu/2024/04/nitrogen-fixing-organelle/
+
+### A second origin of chloroplasts
+
+<a href="https://commons.wikimedia.org/wiki/File:Paulinella_chromatophora.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Paulinella_chromatophora.jpg/500px-Paulinella_chromatophora.jpg" width="300" alt="Drawing of Paulinella chromatophora with its two green chromatophores"></a>
+
+The amoeba _Paulinella chromatophora_ acquired its own photosynthetic organelle
+from a cyanobacterium about 90-140 million years ago, independently of the
+event that gave rise to every plant and algal chloroplast.
+
+https://en.wikipedia.org/wiki/Paulinella
+
+## Photosynthetic animals
+
+### Kleptoplasty
+
+<a href="https://commons.wikimedia.org/wiki/File:Elysia-chlorotica-body.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Elysia-chlorotica-body.jpg/500px-Elysia-chlorotica-body.jpg" width="300" alt="The sea slug Elysia chlorotica, green from stolen chloroplasts"></a>
+
+Some animals eat algae, digest everything except the chloroplasts, and keep
+those chloroplasts functional inside their own cells — literally retaining
+another organism's photosynthetic machinery. The sea slug _Elysia chlorotica_
+can survive for months on sunlight after a single algal meal this way.
+
+https://en.wikipedia.org/wiki/Kleptoplasty
+https://en.wikipedia.org/wiki/Elysia_chlorotica
+
+### Solar-powered worms
+
+<a href="https://commons.wikimedia.org/wiki/File:Symsagittifera_roscoffensis%28Jersey%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Symsagittifera_roscoffensis%28Jersey%29.jpg/500px-Symsagittifera_roscoffensis%28Jersey%29.jpg" width="300" alt="Symsagittifera roscoffensis worms, green from their algae"></a>
+
+The acoel _Symsagittifera roscoffensis_ goes a different route: instead of
+keeping just the chloroplasts, it hosts whole living algal cells in its tissues
+and cannot survive without them. Acoels are themselves an oddity — long lumped
+in with flatworms, they may be one of the earliest branching groups of
+bilaterally symmetric animals.
+
+https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis
+https://en.wikipedia.org/wiki/Acoela
+
+### Photosynthetic salamander
+
+<a href="https://commons.wikimedia.org/wiki/File:Spotted_Salamander%2C_Cantley%2C_Quebec.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Spotted_Salamander%2C_Cantley%2C_Quebec.jpg/500px-Spotted_Salamander%2C_Cantley%2C_Quebec.jpg" width="300" alt="Spotted salamander"></a>
+
+Spotted salamander embryos have algae living _inside_ their cells — the only
+known vertebrate with photosynthetic organisms inside its cells. The algae
+provide oxygen and the embryo provides CO2 and nutrients.
+
+https://en.wikipedia.org/wiki/Spotted_salamander#Algal_symbiont
+https://www.nature.com/articles/news.2010.384
+
+## Sex and reproduction
+
+### Parthenogenesis
+
+Parthenogenesis is reproduction where an embryo grows from unfertilized eggs
+(https://en.wikipedia.org/wiki/Parthenogenesis)
+
+Some species (e.g. whiptail lizards) are entirely female
+(https://www.scienceabc.com/nature/animals/are-there-any-all-female-species-in-the-wild.html)
+
+There are other types of asexual reproduction as well
+https://en.wikipedia.org/wiki/Asexual_reproduction
+
+### A clonal species that appeared in the pet trade
+
+<a href="https://commons.wikimedia.org/wiki/File:Procambarus_fallax_forma_virginalis.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Procambarus_fallax_forma_virginalis.jpg/500px-Procambarus_fallax_forma_virginalis.jpg" width="300" alt="Marbled crayfish in an aquarium"></a>
+
+The marbled crayfish was first noticed in the German aquarium trade in 1995 and
+has no known wild population of origin. Every individual is a triploid female
+that clones herself, and released pets have founded invasive populations.
+
+https://en.wikipedia.org/wiki/Marbled_crayfish
+
+### Needing sperm without using it
+
+The Amazon molly is an all-female fish. Her eggs only start developing after
+mating with a male of a related species, but his DNA is not passed on, so the
+offspring are clones of the mother.
+
+https://en.wikipedia.org/wiki/Amazon_molly
+
+### Queens that lay another species
+
+<a href="https://commons.wikimedia.org/wiki/File:Messor_ibericus.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Messor_ibericus.jpg/500px-Messor_ibericus.jpg" width="300" alt="Head of a Messor ibericus ant"></a>
+
+Queens of the harvester ant _Messor ibericus_ need sperm from a different
+species, _Messor structor_, to make workers, which are all hybrids. To keep a
+supply, they lay eggs with their own nuclear DNA removed, which develop into
+cloned _M. structor_ males.
+
+https://en.wikipedia.org/wiki/Messor_ibericus#Xenoparity
+
+### Species with "more than two sexes"?
+
+https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-more-than-2-sexes
+
+See also https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems
+
+- The split gill mushroom _Schizophyllum commune_ has an estimated 23,328 mating types https://en.wikipedia.org/wiki/Schizophyllum_commune
+- The ciliate _Tetrahymena thermophila_ has seven https://en.wikipedia.org/wiki/Tetrahymena
+- White-throated sparrows come in two color morphs set by a chromosomal inversion, and each morph nearly always mates with the other, so the species behaves as if it had four sexes https://en.wikipedia.org/wiki/White-throated_sparrow
+
+### Male pregnancy
+
+<a href="https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg/500px-Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg" width="300" alt="Seahorse"></a>
+
+Male seahorses carry and give birth to the young
+
+https://en.wikipedia.org/wiki/Male_pregnancy
+
+### Males that fuse into females
+
+<a href="https://commons.wikimedia.org/wiki/File:Ceratias_holboelli.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ceratias_holboelli.jpg/500px-Ceratias_holboelli.jpg" width="300" alt="Drawing of a female deep-sea anglerfish, Ceratias holboelli"></a>
+
+In some deep-sea anglerfish the tiny male bites onto a female and fuses with
+her permanently, sharing her bloodstream. A body would normally reject that
+like a mismatched transplant; these species have lost key adaptive immunity
+genes, including ones needed to mature antibodies and build T-cell receptors.
+
+https://en.wikipedia.org/wiki/Anglerfish#Reproduction
+https://pubmed.ncbi.nlm.nih.gov/32732279/
+
+### Sexual cannibalism
+
+Sexual cannibalism is common across the tree of life
+https://en.wikipedia.org/wiki/Sexual_cannibalism
+
+There are other types of cannibalism also
+https://en.wikipedia.org/wiki/Cannibalism
+
+See also: trophic eggs (eggs as food) https://en.wikipedia.org/wiki/Trophic_egg
+
+### Traumatic insemination
+
+A number of examples listed here https://en.wikipedia.org/wiki/Sexual_conflict
+
+### Odd genitalia
+
+- Kangaroos have "three vaginas" https://grist.org/animals/kangaroo-genitals-are-weirder-than-you-ever-thought-possible-2/
+
+### Gynandromorphs
 
 <a href="https://commons.wikimedia.org/wiki/File:Open_wing_basking_position_of_Gynandromorph_of_Athyma_inara_Westwood%2C_1850_-_Colour_Sergeant_butterfly_MG_0820_WLB.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Open_wing_basking_position_of_Gynandromorph_of_Athyma_inara_Westwood%2C_1850_-_Colour_Sergeant_butterfly_MG_0820_WLB.jpg/500px-Open_wing_basking_position_of_Gynandromorph_of_Athyma_inara_Westwood%2C_1850_-_Colour_Sergeant_butterfly_MG_0820_WLB.jpg" width="300" alt="Gynandromorph butterfly, male on one side and female on the other"></a>
 
@@ -214,7 +461,7 @@ https://www.cell.com/current-biology/fulltext/S0960-9822(16)30263-9
 
 The salmon parasite _Henneguya zschokkei_ went a different way: it kept the
 organelle but lost the mitochondrial genome and with it the ability to breathe
-oxygen, the first animal known to do so. It is a myxozoan (see below).
+oxygen, the first animal known to do so. It is a myxozoan (see Odd organisms above).
 
 https://en.wikipedia.org/wiki/Henneguya_zschokkei
 
@@ -225,135 +472,7 @@ single-celled alga has 7
 
 https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html
 
-## Horizontal gene transfer
-
-### Bdelloid rotifers — animals full of foreign DNA
-
-<a href="https://commons.wikimedia.org/wiki/File:Bdelloid.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bdelloid.JPG/500px-Bdelloid.JPG" width="300" alt="Bdelloid rotifers and their jaws under an electron microscope"></a>
-
-Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
-tens of millions of years. Instead of swapping genes through mating, their
-genomes are packed with DNA from bacteria, fungi, and plants — acquired through
-horizontal gene transfer.
-They may pick up foreign genes when they desiccate and rehydrate, temporarily
-opening up their DNA to outside fragments. Some of these foreign genes are
-functional and help them survive.
-
-https://en.wikipedia.org/wiki/Bdelloid_rotifer
-https://www.nature.com/articles/nature07817
-
-### A bacterial gene in the coffee berry borer beetle
-
-Horizontal gene transfer moves a gene from one species into another, instead of
-from parent to offspring. In a possible adaptive transfer from bacteria to a
-eukaryote, the coffee berry borer beetle appears to have acquired a bacterial
-gene. To work in the beetle the gene gained a poly-A tail and lost the
-Shine-Dalgarno sequence, the ribosome binding site of bacterial mRNAs
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/
-
-also https://www.cell.com/cell/fulltext/S0092-8674(19)30097-2
-
-### Cross-species BovB transposon transfers
-
-Or "How a quarter of the cow genome came from snakes"
-http://phenomena.nationalgeographic.com/2013/01/01/how-a-quarter-of-the-cow-genome-came-from-snakes/
-
-Source http://www.pnas.org/content/110/3/1012.full
-
-### Every sweet potato is naturally transgenic
-
-Cultivated sweet potatoes carry DNA from _Agrobacterium_, the bacterium genetic
-engineers use to put genes into plants. The bacterial genes are switched on in
-the crop and missing from its closest wild relatives, so the transfer seems to
-have happened around the time of domestication.
-
-https://en.wikipedia.org/wiki/Sweet_potato#Transgenicity
-https://www.pnas.org/doi/10.1073/pnas.1419685112
-
-### Aphids that make their own pigment
-
-Animals normally get carotenoids, the red and orange pigments, from food. Pea
-aphids make their own, using genes their ancestors picked up from a fungus.
-
-https://en.wikipedia.org/wiki/Acyrthosiphon_pisum
-https://pubmed.ncbi.nlm.nih.gov/20431015/
-
-## New organelles
-
-Mitochondria and chloroplasts began as bacteria living inside other cells, each
-in a single ancient event. It has happened again since.
-
-### The nitroplast
-
-The marine alga _Braarudosphaera bigelowii_ carries a former cyanobacterium,
-UCYN-A, that fixes nitrogen for it. In 2024 it was reclassified as an organelle,
-the first known that fixes nitrogen: it divides in step with the host cell and
-imports proteins made by the host.
-
-https://en.wikipedia.org/wiki/Nitroplast
-https://news.ucsc.edu/2024/04/nitrogen-fixing-organelle/
-
-### A second origin of chloroplasts
-
-<a href="https://commons.wikimedia.org/wiki/File:Paulinella_chromatophora.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Paulinella_chromatophora.jpg/500px-Paulinella_chromatophora.jpg" width="300" alt="Drawing of Paulinella chromatophora with its two green chromatophores"></a>
-
-The amoeba _Paulinella chromatophora_ acquired its own photosynthetic organelle
-from a cyanobacterium about 90-140 million years ago, independently of the
-event that gave rise to every plant and algal chloroplast.
-
-https://en.wikipedia.org/wiki/Paulinella
-
-## Photosynthetic animals
-
-### Kleptoplasty
-
-<a href="https://commons.wikimedia.org/wiki/File:Elysia-chlorotica-body.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Elysia-chlorotica-body.jpg/500px-Elysia-chlorotica-body.jpg" width="300" alt="The sea slug Elysia chlorotica, green from stolen chloroplasts"></a>
-
-Some animals eat algae, digest everything except the chloroplasts, and keep
-those chloroplasts functional inside their own cells — literally retaining
-another organism's photosynthetic machinery. The sea slug _Elysia chlorotica_
-can survive for months on sunlight after a single algal meal this way.
-
-https://en.wikipedia.org/wiki/Kleptoplasty
-https://en.wikipedia.org/wiki/Elysia_chlorotica
-
-### Solar-powered worms
-
-<a href="https://commons.wikimedia.org/wiki/File:Symsagittifera_roscoffensis%28Jersey%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Symsagittifera_roscoffensis%28Jersey%29.jpg/500px-Symsagittifera_roscoffensis%28Jersey%29.jpg" width="300" alt="Symsagittifera roscoffensis worms, green from their algae"></a>
-
-The acoel _Symsagittifera roscoffensis_ goes a different route: instead of
-keeping just the chloroplasts, it hosts whole living algal cells in its tissues
-and cannot survive without them. Acoels are themselves an oddity — long lumped
-in with flatworms, they may be one of the earliest branching groups of
-bilaterally symmetric animals.
-
-https://en.wikipedia.org/wiki/Symsagittifera_roscoffensis
-https://en.wikipedia.org/wiki/Acoela
-
-### Photosynthetic salamander
-
-<a href="https://commons.wikimedia.org/wiki/File:Spotted_Salamander%2C_Cantley%2C_Quebec.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Spotted_Salamander%2C_Cantley%2C_Quebec.jpg/500px-Spotted_Salamander%2C_Cantley%2C_Quebec.jpg" width="300" alt="Spotted salamander"></a>
-
-Spotted salamander embryos have algae living _inside_ their cells — the only
-known vertebrate with photosynthetic organisms inside its cells. The algae
-provide oxygen and the embryo provides CO2 and nutrients.
-
-https://en.wikipedia.org/wiki/Spotted_salamander#Algal_symbiont
-https://www.nature.com/articles/news.2010.384
-
-## Myxozoa — animals that became microscopic parasites
-
-Myxozoans are cnidarians (jellyfish relatives) that evolved into tiny parasites,
-losing nearly everything that makes an animal recognizable — no gut, no nervous
-system, and in most species no muscles. Some are just a handful of cells. They
-were classified as protists for over a century before molecular evidence
-revealed they were animals all along.
-
-https://en.wikipedia.org/wiki/Myxozoa
-https://www.smithsonianmag.com/smart-news/parasite-really-micro-jellyfish-180957326/
-
-## Octopus RNA editing
+### Octopus RNA editing
 
 Most animals rely on DNA mutations for genetic variation. Coleoid cephalopods
 (octopuses, squid, cuttlefish) also extensively edit their RNA after
@@ -364,162 +483,6 @@ evolution.
 https://en.wikipedia.org/wiki/RNA_editing#In_cephalopods
 https://www.cell.com/cell/fulltext/S0092-8674(17)30340-6
 https://www.nature.com/articles/d41586-017-00612-y
-
-## Wolbachia — the most successful parasite on earth
-
-_Wolbachia_ is a bacterium that infects an estimated 40-60% of all insect
-species. It manipulates host reproduction in wild ways: killing males, turning
-genetic males into females, enabling females to reproduce without mating, or
-making the sperm of infected males lethal to the eggs of uninfected females. It
-spreads by being passed from mother to offspring and has become so integrated
-that some species can no longer survive without it.
-
-https://en.wikipedia.org/wiki/Wolbachia
-https://www.nationalgeographic.com/science/article/one-parasite-to-rule-them-all-wolbachia-protects-against-mosquito-borne-diseases
-
-## Immortal jellyfish
-
-<a href="https://commons.wikimedia.org/wiki/File:Turritopsis_dohrnii.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Turritopsis_dohrnii.jpg" width="300" alt="Turritopsis dohrnii medusa"></a>
-
-_Turritopsis dohrnii_ can revert from its adult medusa form back to its juvenile
-polyp stage, essentially restarting its life cycle. It does this by reprogramming
-its own cells (transdifferentiation) — adult cells revert and transform into the
-cell types needed to rebuild a juvenile body.
-
-https://en.wikipedia.org/wiki/Turritopsis_dohrnii
-https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html
-
-## Transmissible cancers
-
-A few cancers have escaped the animal they arose in and spread as parasites.
-Canine transmissible venereal tumor is a single dog's cell lineage that has
-been passing between dogs for thousands of years, the oldest known cell line
-still growing. Tasmanian devils have a facial tumor that spreads by biting, and
-clam cancers drift through seawater and have even jumped between species.
-
-https://en.wikipedia.org/wiki/Clonally_transmissible_cancer
-https://www.nature.com/articles/nature18599
-https://en.wikipedia.org/wiki/Canine_transmissible_venereal_tumor
-
-## Cellular
-
-### Multiple-fission cell division
-
-Dental plaque bacteria elongate and then split into 3-14 cells in a single cell
-division
-
-https://www.sciencealert.com/bacteria-in-your-mouth-reproduce-in-a-strange-rare-way-scientists-discover
-
-More info https://en.wikipedia.org/wiki/Fission_(biology)#Multiple_fission
-
-### A bacterium you can see without a microscope
-
-<a href="https://commons.wikimedia.org/wiki/File:Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg/500px-Morphology_and_ultrastructure_of_Ca._T._magnifica.jpg" width="300" alt="Micrographs of a Thiomargarita magnifica filament"></a>
-
-_Thiomargarita magnifica_, found on sunken mangrove leaves in Guadeloupe, is a
-single bacterial cell about 1 cm long, and some reach 2 cm.
-
-https://en.wikipedia.org/wiki/Thiomargarita_magnifica
-
-### A seaweed that is one cell
-
-<a href="https://commons.wikimedia.org/wiki/File:Caulerpa_prolifera.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Caulerpa_prolifera.JPG/500px-Caulerpa_prolifera.JPG" width="300" alt="Caulerpa prolifera fronds"></a>
-
-_Caulerpa_ seaweeds grow fronds, stems and root-like holdfasts, yet the whole
-alga is a single cell with many nuclei. They are among the largest single
-cells in the world.
-
-https://en.wikipedia.org/wiki/Caulerpa
-
-## Sex and reproduction
-
-### Parthenogenesis
-
-Parthenogenesis is reproduction where an embryo grows from unfertilized eggs
-(https://en.wikipedia.org/wiki/Parthenogenesis)
-
-Some species (e.g. whiptail lizards) are entirely female
-(https://www.scienceabc.com/nature/animals/are-there-any-all-female-species-in-the-wild.html)
-
-There are other types of asexual reproduction as well
-https://en.wikipedia.org/wiki/Asexual_reproduction
-
-### A clonal species that appeared in the pet trade
-
-<a href="https://commons.wikimedia.org/wiki/File:Procambarus_fallax_forma_virginalis.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Procambarus_fallax_forma_virginalis.jpg/500px-Procambarus_fallax_forma_virginalis.jpg" width="300" alt="Marbled crayfish in an aquarium"></a>
-
-The marbled crayfish was first noticed in the German aquarium trade in 1995 and
-has no known wild population of origin. Every individual is a triploid female
-that clones herself, and released pets have founded invasive populations.
-
-https://en.wikipedia.org/wiki/Marbled_crayfish
-
-### Needing sperm without using it
-
-The Amazon molly is an all-female fish. Her eggs only start developing after
-mating with a male of a related species, but his DNA is not passed on, so the
-offspring are clones of the mother.
-
-https://en.wikipedia.org/wiki/Amazon_molly
-
-### Queens that lay another species
-
-<a href="https://commons.wikimedia.org/wiki/File:Messor_ibericus.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Messor_ibericus.jpg/500px-Messor_ibericus.jpg" width="300" alt="Head of a Messor ibericus ant"></a>
-
-Queens of the harvester ant _Messor ibericus_ need sperm from a different
-species, _Messor structor_, to make workers, which are all hybrids. To keep a
-supply, they lay eggs with their own nuclear DNA removed, which develop into
-cloned _M. structor_ males.
-
-https://en.wikipedia.org/wiki/Messor_ibericus#Xenoparity
-
-### Species with "more than two sexes"?
-
-https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-more-than-2-sexes
-
-See also https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems
-
-- The split gill mushroom _Schizophyllum commune_ has an estimated 23,328 mating types https://en.wikipedia.org/wiki/Schizophyllum_commune
-- The ciliate _Tetrahymena thermophila_ has seven https://en.wikipedia.org/wiki/Tetrahymena
-- White-throated sparrows come in two color morphs set by a chromosomal inversion, and each morph nearly always mates with the other, so the species behaves as if it had four sexes https://en.wikipedia.org/wiki/White-throated_sparrow
-
-### Male pregnancy
-
-<a href="https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg/500px-Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg" width="300" alt="Seahorse"></a>
-
-Male seahorses carry and give birth to the young
-
-https://en.wikipedia.org/wiki/Male_pregnancy
-
-### Males that fuse into females
-
-<a href="https://commons.wikimedia.org/wiki/File:Ceratias_holboelli.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ceratias_holboelli.jpg/500px-Ceratias_holboelli.jpg" width="300" alt="Drawing of a female deep-sea anglerfish, Ceratias holboelli"></a>
-
-In some deep-sea anglerfish the tiny male bites onto a female and fuses with
-her permanently, sharing her bloodstream. A body would normally reject that
-like a mismatched transplant; these species have lost key adaptive immunity
-genes, including ones needed to mature antibodies and build T-cell receptors.
-
-https://en.wikipedia.org/wiki/Anglerfish#Reproduction
-https://pubmed.ncbi.nlm.nih.gov/32732279/
-
-### Sexual cannibalism
-
-Sexual cannibalism is common across the tree of life
-https://en.wikipedia.org/wiki/Sexual_cannibalism
-
-There are other types of cannibalism also
-https://en.wikipedia.org/wiki/Cannibalism
-
-See also: trophic eggs (eggs as food) https://en.wikipedia.org/wiki/Trophic_egg
-
-### Traumatic insemination
-
-A number of examples listed here https://en.wikipedia.org/wiki/Sexual_conflict
-
-### Odd genitalia
-
-- Kangaroos have "three vaginas" https://grist.org/animals/kangaroo-genitals-are-weirder-than-you-ever-thought-possible-2/
 
 ## Non-random segregation of chromosomes
 
@@ -588,15 +551,69 @@ https://en.wikipedia.org/wiki/Transgenerational_epigenetic_inheritance
 There are skeptics also
 http://www.wiringthebrain.com/2018/07/calibrating-scientific-skepticism-wider.html
 
-## Viruses that infect viruses
+## Horizontal gene transfer
+
+### Bdelloid rotifers — animals full of foreign DNA
+
+<a href="https://commons.wikimedia.org/wiki/File:Bdelloid.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bdelloid.JPG/500px-Bdelloid.JPG" width="300" alt="Bdelloid rotifers and their jaws under an electron microscope"></a>
+
+Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
+tens of millions of years. Instead of swapping genes through mating, their
+genomes are packed with DNA from bacteria, fungi, and plants — acquired through
+horizontal gene transfer.
+They may pick up foreign genes when they desiccate and rehydrate, temporarily
+opening up their DNA to outside fragments. Some of these foreign genes are
+functional and help them survive.
+
+https://en.wikipedia.org/wiki/Bdelloid_rotifer
+https://www.nature.com/articles/nature07817
+
+### A bacterial gene in the coffee berry borer beetle
+
+Horizontal gene transfer moves a gene from one species into another, instead of
+from parent to offspring. In a possible adaptive transfer from bacteria to a
+eukaryote, the coffee berry borer beetle appears to have acquired a bacterial
+gene. To work in the beetle the gene gained a poly-A tail and lost the
+Shine-Dalgarno sequence, the ribosome binding site of bacterial mRNAs
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3306691/
+
+also https://www.cell.com/cell/fulltext/S0092-8674(19)30097-2
+
+### Cross-species BovB transposon transfers
+
+Or "How a quarter of the cow genome came from snakes"
+http://phenomena.nationalgeographic.com/2013/01/01/how-a-quarter-of-the-cow-genome-came-from-snakes/
+
+Source http://www.pnas.org/content/110/3/1012.full
+
+### Every sweet potato is naturally transgenic
+
+Cultivated sweet potatoes carry DNA from _Agrobacterium_, the bacterium genetic
+engineers use to put genes into plants. The bacterial genes are switched on in
+the crop and missing from its closest wild relatives, so the transfer seems to
+have happened around the time of domestication.
+
+https://en.wikipedia.org/wiki/Sweet_potato#Transgenicity
+https://www.pnas.org/doi/10.1073/pnas.1419685112
+
+### Aphids that make their own pigment
+
+Animals normally get carotenoids, the red and orange pigments, from food. Pea
+aphids make their own, using genes their ancestors picked up from a fungus.
+
+https://en.wikipedia.org/wiki/Acyrthosiphon_pisum
+https://pubmed.ncbi.nlm.nih.gov/20431015/
+
+## Viruses, transposons and pseudogenes
+
+### Viruses that infect viruses
 
 Virophages are small viruses that can only replicate inside a cell already
 infected by a giant virus, hijacking the giant virus's machinery and hampering
 it. The first, Sputnik, was found in 2008 in a Paris cooling tower.
 
 https://en.wikipedia.org/wiki/Virophage
-
-## Virus genes repurposed by animals
 
 ### Arc — a virus gene co-opted for neuron communication
 
@@ -616,8 +633,6 @@ from ancient retroviruses that infected our ancestors. Different mammalian
 lineages independently captured different retroviruses for this purpose.
 
 https://en.wikipedia.org/wiki/Syncytin
-
-## Transposons and pseudogenes
 
 ### A transposon in an intron made the peppered moth black
 
