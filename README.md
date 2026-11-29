@@ -98,7 +98,7 @@ https://nautil.us/half-male-half-female-total-animal-234910/
 
 <a href="https://commons.wikimedia.org/wiki/File:CalicoCat.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CalicoCat.jpg/500px-CalicoCat.jpg" width="300" alt="Calico cat"></a>
 
-Mammalian females are genetic mosaics: each cell randomly inactivates one X
+Female placental mammals are genetic mosaics: each cell randomly inactivates one X
 chromosome early in development, and all descendant cells keep the same X
 silenced. In calico cats, X-linked coat color genes on different parental X
 chromosomes produce patches of orange and black fur, making the mosaicism
@@ -204,9 +204,9 @@ https://en.wikipedia.org/wiki/Ellobius_lutescens
 ### Organisms without mitochondria
 
 Almost all eukaryotes have mitochondria, so finding one without them was a big
-deal. _Monocercomonoides exilis_ is a gut microbe of chinchillas that completely lost its
-mitochondria, replacing their essential functions with a system borrowed from
-bacteria. Other organisms like _Giardia_ have heavily reduced remnants, but
+deal. _Monocercomonoides exilis_ is a gut microbe of chinchillas that completely
+lost its mitochondria, replacing their essential functions with a system
+borrowed from bacteria. Other organisms like _Giardia_ have heavily reduced remnants, but
 _Monocercomonoides_ appears to have none at all.
 
 https://en.wikipedia.org/wiki/Monocercomonoides
@@ -232,8 +232,9 @@ https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html
 <a href="https://commons.wikimedia.org/wiki/File:Bdelloid.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bdelloid.JPG/500px-Bdelloid.JPG" width="300" alt="Bdelloid rotifers and their jaws under an electron microscope"></a>
 
 Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
-tens of millions of years. Instead of swapping genes through mating, their genomes are packed with
-DNA from bacteria, fungi, and plants — acquired through horizontal gene transfer.
+tens of millions of years. Instead of swapping genes through mating, their
+genomes are packed with DNA from bacteria, fungi, and plants — acquired through
+horizontal gene transfer.
 They may pick up foreign genes when they desiccate and rehydrate, temporarily
 opening up their DNA to outside fragments. Some of these foreign genes are
 functional and help them survive.
@@ -268,6 +269,7 @@ the crop and missing from its closest wild relatives, so the transfer seems to
 have happened around the time of domestication.
 
 https://en.wikipedia.org/wiki/Sweet_potato#Transgenicity
+https://www.pnas.org/doi/10.1073/pnas.1419685112
 
 ### Aphids that make their own pigment
 
@@ -275,6 +277,7 @@ Animals normally get carotenoids, the red and orange pigments, from food. Pea
 aphids make their own, using genes their ancestors picked up from a fungus.
 
 https://en.wikipedia.org/wiki/Acyrthosiphon_pisum
+https://pubmed.ncbi.nlm.nih.gov/20431015/
 
 ## New organelles
 
@@ -289,6 +292,7 @@ the first known that fixes nitrogen: it divides in step with the host cell and
 imports proteins made by the host.
 
 https://en.wikipedia.org/wiki/Nitroplast
+https://news.ucsc.edu/2024/04/nitrogen-fixing-organelle/
 
 ### A second origin of chloroplasts
 
@@ -342,9 +346,9 @@ https://www.nature.com/articles/news.2010.384
 
 Myxozoans are cnidarians (jellyfish relatives) that evolved into tiny parasites,
 losing nearly everything that makes an animal recognizable — no gut, no nervous
-system, and in most species no muscles. Some are just a handful of cells. They were classified as
-protists for over a century before molecular evidence revealed they were animals
-all along.
+system, and in most species no muscles. Some are just a handful of cells. They
+were classified as protists for over a century before molecular evidence
+revealed they were animals all along.
 
 https://en.wikipedia.org/wiki/Myxozoa
 https://www.smithsonianmag.com/smart-news/parasite-really-micro-jellyfish-180957326/
@@ -352,8 +356,8 @@ https://www.smithsonianmag.com/smart-news/parasite-really-micro-jellyfish-180957
 ## Octopus RNA editing
 
 Most animals rely on DNA mutations for genetic variation. Coleoid cephalopods
-(octopuses, squid, cuttlefish) also extensively edit their RNA after transcription,
-rewriting genetic instructions on the fly. This may help them adapt to
+(octopuses, squid, cuttlefish) also extensively edit their RNA after
+transcription, rewriting genetic instructions on the fly. This may help them adapt to
 temperature changes rapidly but appears to come at the cost of slower DNA-level
 evolution.
 
@@ -394,6 +398,7 @@ still growing. Tasmanian devils have a facial tumor that spreads by biting, and
 clam cancers drift through seawater and have even jumped between species.
 
 https://en.wikipedia.org/wiki/Clonally_transmissible_cancer
+https://www.nature.com/articles/nature18599
 https://en.wikipedia.org/wiki/Canine_transmissible_venereal_tumor
 
 ## Cellular
@@ -421,7 +426,7 @@ https://en.wikipedia.org/wiki/Thiomargarita_magnifica
 <a href="https://commons.wikimedia.org/wiki/File:Caulerpa_prolifera.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Caulerpa_prolifera.JPG/500px-Caulerpa_prolifera.JPG" width="300" alt="Caulerpa prolifera fronds"></a>
 
 _Caulerpa_ seaweeds grow fronds, stems and root-like holdfasts, yet the whole
-plant is a single cell with many nuclei. They are among the largest single
+alga is a single cell with many nuclei. They are among the largest single
 cells in the world.
 
 https://en.wikipedia.org/wiki/Caulerpa
@@ -492,10 +497,11 @@ https://en.wikipedia.org/wiki/Male_pregnancy
 
 In some deep-sea anglerfish the tiny male bites onto a female and fuses with
 her permanently, sharing her bloodstream. A body would normally reject that
-like a mismatched transplant; these species have lost key immune genes for
-making antibodies and T-cell receptors.
+like a mismatched transplant; these species have lost key adaptive immunity
+genes, including ones needed to mature antibodies and build T-cell receptors.
 
 https://en.wikipedia.org/wiki/Anglerfish#Reproduction
+https://pubmed.ncbi.nlm.nih.gov/32732279/
 
 ### Sexual cannibalism
 
