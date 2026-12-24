@@ -36,7 +36,7 @@ Try our game [(PhyloGuessr)](https://phyloguessr.com) to test your knowledge of 
 - Mangoes, cashews, and pistachio are related to poison ivy [(Stiefel, Scientific American)](https://www.scientificamerican.com/article/what-do-cashews-mangoes-and-poison-ivy-have-in-common/)
 - Humans are more closely related to mushrooms than plants [(Inglis-Arkell, Gizmodo)](https://gizmodo.com/why-are-mushrooms-more-like-humans-than-they-are-like-p-5940434)
 - Humans are more closely related to a sea urchin than a fly or worm [(ABC Science)](https://www.abc.net.au/science/articles/2006/11/10/1785449.htm)
-- Comb jellies are likely the sibling group to all other animals, not sponges [(MBARI)](https://www.mbari.org/news/genetic-research-offers-new-perspective-on-the-early-evolution-of-animals/)
+- Comb jellies are likely the sibling group to all other animals, not sponges [(MBARI)](https://www.mbari.org/news/genetic-research-offers-new-perspective-on-the-early-evolution-of-animals/) [(Schultz et al. 2023)](https://www.nature.com/articles/s41586-023-05936-6). This is still argued over: a 2025 paper in Science that put sponges first was retracted in 2026 [(Thorp 2026)](https://doi.org/10.1126/science.aef5589)
 - Oak trees are more related to pumpkins than to pine trees [(Domain of Science)](https://www.youtube.com/watch?v=ONVpFtiD-fo)
 - Horses are more closely related to rhinos than antelope (even vs odd toed ungulates) [(Odd-toed ungulate)](https://en.wikipedia.org/wiki/Odd-toed_ungulate)
 - Hyraxes (rodent-looking mammals) are more related to manatees and elephants than to any rodent [(Hyrax)](https://en.wikipedia.org/wiki/Hyrax)
@@ -51,6 +51,7 @@ Try our game [(PhyloGuessr)](https://phyloguessr.com) to test your knowledge of 
 - Termites are actually a lineage of cockroaches (nested inside the cockroach family tree) [(Termite)](https://en.wikipedia.org/wiki/Termite#Taxonomy)
 - Red pandas are not closely related to giant pandas — they're in the weasel/raccoon superfamily [(Red panda)](https://en.wikipedia.org/wiki/Red_panda)
 - Whales evolved from hoofed land mammals and are closely related to hippos [(Evolution of cetaceans)](https://en.wikipedia.org/wiki/Evolution_of_cetaceans)
+- Everything with a cell nucleus, including us, appears to be a branch inside the archaea, single-celled microbes once lumped in with bacteria. Our closest known relatives there are the Asgard archaea [(Eme et al. 2023)](https://www.nature.com/articles/s41586-023-06186-2)
 - Butterflies are a branch inside the moths, so some moths are closer to butterflies than to other moths [(Moth)](https://en.wikipedia.org/wiki/Moth)
 
 ### No such thing as a...
@@ -65,7 +66,7 @@ Try our game [(PhyloGuessr)](https://phyloguessr.com) to test your knowledge of 
 
 ### Evolutionary hypotheses
 
-- The eukaryotic nucleus evolved from a giant DNA virus? [(Viral eukaryogenesis)](https://en.wikipedia.org/wiki/Viral_eukaryogenesis)
+- The eukaryotic nucleus evolved from a giant DNA virus? [(Viral eukaryogenesis)](https://en.wikipedia.org/wiki/Viral_eukaryogenesis) (see also [Viruses that build a nucleus](#viruses-that-build-a-nucleus) below)
 
 ### Frozen hybrids and clonal seeds in citrus
 
@@ -100,12 +101,10 @@ nuclear genome), which mixes both parents.
 
 [(List of examples of convergent evolution)](https://en.wikipedia.org/wiki/List_of_examples_of_convergent_evolution)
 
-#### Parenting
-
-The concept of 'parental care' evolved independently in many lineages through
-convergent evolution
-
-[(Parental care)](https://en.wikipedia.org/wiki/Parental_care)
+- Crustaceans have evolved a crab-like body at least five separate times, so king crabs and porcelain crabs are not true crabs [(Carcinisation)](https://en.wikipedia.org/wiki/Carcinisation)
+- C4 photosynthesis, a way of concentrating CO2 that maize and sugarcane use, evolved more than 60 times in 19 plant families [(C4 carbon fixation)](https://en.wikipedia.org/wiki/C4_carbon_fixation)
+- Echolocating bats and dolphins independently made some of the same changes to prestin, a protein used in hearing. A family tree built from that one protein wrongly groups dolphins with bats [(Liu et al. 2010)](https://pubmed.ncbi.nlm.nih.gov/20129036/)
+- Parental care evolved independently in many lineages [(Parental care)](https://en.wikipedia.org/wiki/Parental_care)
 
 ## Odd organisms
 
@@ -156,6 +155,84 @@ clam cancers drift through seawater and have even jumped between species.
 [(Metzger et al. 2016)](https://www.nature.com/articles/nature18599)
 [(Canine transmissible venereal tumor)](https://en.wikipedia.org/wiki/Canine_transmissible_venereal_tumor)
 
+### A parasite that replaces a fish's tongue
+
+<a href="https://commons.wikimedia.org/wiki/File:Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG/500px-Cymothoa_exigua_parassita_Lithognathus_mormyrus.JPG" width="300" alt="A tongue-replacing isopod looking out of a fish's mouth"></a>
+
+_Cymothoa exigua_, a relative of woodlice, crawls into a fish's mouth and cuts
+off the blood supply to its tongue. When the tongue withers and drops off, the
+parasite clamps onto the stub and takes its place.
+
+[(Cymothoa exigua)](https://en.wikipedia.org/wiki/Cymothoa_exigua)
+
+### Barnacles that feminize male crabs
+
+<a href="https://commons.wikimedia.org/wiki/File:Sacculina_carcini_%28double_infection%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sacculina_carcini_%28double_infection%29.jpg/500px-Sacculina_carcini_%28double_infection%29.jpg" width="300" alt="Underside of a crab with two Sacculina parasites bulging from its abdomen"></a>
+
+_Sacculina_ is a barnacle that looks nothing like one: it lives inside a crab
+and sterilizes it. An infected male crab grows the wide, flat abdomen of a
+female and even performs female mating dances.
+
+[(Sacculina)](https://en.wikipedia.org/wiki/Sacculina)
+
+### A worm with one head and many rear ends
+
+<a href="https://commons.wikimedia.org/wiki/File:Ramisyllis_multicaudata_Sarah_Faulwetter_Capture.png"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ramisyllis_multicaudata_Sarah_Faulwetter_Capture.png/500px-Ramisyllis_multicaudata_Sarah_Faulwetter_Capture.png" width="300" alt="Drawing of the branching worm Ramisyllis multicaudata, with one head and many tails"></a>
+
+_Ramisyllis multicaudata_ lives inside a sponge. Its single head is buried deep
+in the sponge while its body branches over and over like a tree, with the tips
+poking out at the surface. Some branches turn into breeding units full of eggs
+or sperm that break off.
+
+[(Ramisyllis multicaudata)](https://en.wikipedia.org/wiki/Ramisyllis_multicaudata)
+[(Ponz-Segrelles et al. 2021)](https://pubmed.ncbi.nlm.nih.gov/33813762/)
+
+### Frogs that hide their blood to turn transparent
+
+<a href="https://commons.wikimedia.org/wiki/File:Cochranella_susatamai03.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cochranella_susatamai03.jpg/500px-Cochranella_susatamai03.jpg" width="300" alt="A glass frog on a leaf"></a>
+
+A resting glass frog packs about 89% of its red blood cells into its liver,
+which makes it two to three times more see-through. How the packed cells avoid
+forming a clot is not yet known.
+
+[(Taboada et al. 2022)](https://pubmed.ncbi.nlm.nih.gov/36548427/)
+
+### Fish with clear blood
+
+Antarctic icefish are the only vertebrates known to live as adults without
+hemoglobin, the red protein that carries oxygen. Oxygen travels dissolved in
+their blood plasma instead, and broken remnants of the hemoglobin genes are
+still in their genome.
+
+[(Channichthyidae)](https://en.wikipedia.org/wiki/Channichthyidae)
+
+### A fish that sees with chlorophyll
+
+The deep-sea dragonfish _Malacosteus niger_ shines a far-red light that most
+deep-sea animals cannot see. To see it itself, it uses a pigment derived from
+bacterial chlorophyll in its eyes, which it is thought to get from its food.
+
+[(Stoplight loosejaw)](https://en.wikipedia.org/wiki/Stoplight_loosejaw)
+[(Douglas et al. 2016)](https://pubmed.ncbi.nlm.nih.gov/27996027/)
+
+### An ecosystem with one species
+
+In water 2.8 km down a South African gold mine, more than 99.9% of the microbes
+belonged to a single bacterium, _Candidatus_ Desulforudis audaxviator. Its
+genome has what it needs to live alone without sunlight, including genes for
+capturing its own carbon and nitrogen.
+
+[(Chivian et al. 2008)](https://pubmed.ncbi.nlm.nih.gov/18845759/)
+
+### The largest living things
+
+What counts as the largest depends on whether you count a clone, a set of
+genetically identical shoots, as one organism.
+
+- A seagrass clone (_Posidonia australis_) in Shark Bay, Australia, stretches at least 180 km [(Edgeloe et al. 2022)](https://pubmed.ncbi.nlm.nih.gov/35642363/)
+- A honey fungus (_Armillaria ostoyae_) in Oregon covers about 9 square km, mostly hidden underground [(Armillaria ostoyae)](https://en.wikipedia.org/wiki/Armillaria_ostoyae)
+- Pando, an aspen in Utah, looks like a forest, but its roughly 47,000 trunks grow from one root system [(Pando)](<https://en.wikipedia.org/wiki/Pando_(tree)>)
+
 ## Cells
 
 ### Multiple-fission cell division
@@ -200,9 +277,57 @@ none at all.
 
 The salmon parasite _Henneguya zschokkei_ went a different way: it kept the
 organelle but lost the mitochondrial genome and with it the ability to breathe
-oxygen, the first animal known to do so. It is a myxozoan (see Odd organisms above).
+oxygen, the first animal known to do so. It is a myxozoan (see Odd organisms
+above).
 
 [(Henneguya zschokkei)](https://en.wikipedia.org/wiki/Henneguya_zschokkei)
+
+### A single cell with an eye
+
+Some single-celled plankton (warnowiid dinoflagellates) have a structure
+resembling a camera eye, with counterparts of a cornea, lens, iris and retina
+(the ocelloid). It is built from parts the cell already had: the cornea is a
+layer of mitochondria, and the retina is made from chloroplast-type organelles.
+
+[(Gavelis et al. 2015)](https://www.nature.com/articles/nature14593)
+
+### Bacteria inside bacteria inside an insect
+
+Mealybug cells contain the bacterium _Tremblaya_, and inside _Tremblaya_ lives
+another bacterium, _Moranella_. The three split up the job of making essential
+nutrients, using genes from both bacteria plus genes that the insect picked up
+from yet other bacteria.
+
+[(Husnik & McCutcheon 2016)](https://pubmed.ncbi.nlm.nih.gov/27573819/)
+[(Bublitz et al. 2019)](https://pubmed.ncbi.nlm.nih.gov/31587897/)
+
+### A bacterium that lives in mitochondria
+
+_Midichloria mitochondrii_ lives inside the mitochondria of ticks. It is named
+after the midi-chlorians of Star Wars, the microbes that connect Jedi to the
+Force.
+
+[(Midichloria)](https://en.wikipedia.org/wiki/Midichloria)
+[(Stavru et al. 2020)](https://pubmed.ncbi.nlm.nih.gov/32185904/)
+
+### Bacteria that act as electrical cables
+
+Cable bacteria form threads of cells, more than 1 cm long, that conduct
+electricity through seafloor mud. Cells at the bottom take electrons from
+sulfide and pass them up the thread to cells at the top, where there is oxygen.
+
+[(Cable bacteria)](https://en.wikipedia.org/wiki/Cable_bacteria)
+[(Pfeffer et al. 2012)](https://www.nature.com/articles/nature11586)
+
+### A microbe that swims with other microbes
+
+_Mixotricha paradoxa_, which lives in the gut of an Australian termite, is
+covered in what look like beating hairs. They are spiral-shaped bacteria
+(spirochetes) attached to its surface, and it relies on them to move. Its own
+four flagella only steer.
+
+[(Mixotricha)](https://en.wikipedia.org/wiki/Mixotricha)
+[(Fu et al. 2025)](https://pubmed.ncbi.nlm.nih.gov/40832871/)
 
 ## New organelles
 
@@ -239,10 +364,26 @@ event that gave rise to every plant and algal chloroplast.
 Some animals eat algae, digest everything except the chloroplasts, and keep
 those chloroplasts functional inside their own cells — literally retaining
 another organism's photosynthetic machinery. The sea slug _Elysia chlorotica_
-can survive for months on sunlight after a single algal meal this way.
+can go for months without eating after an algal meal.
+
+Whether the slugs live on sunlight is less clear than it sounds. Two related
+species with working stolen chloroplasts also survived months of starvation in
+complete darkness.
 
 [(Kleptoplasty)](https://en.wikipedia.org/wiki/Kleptoplasty)
 [(Elysia chlorotica)](https://en.wikipedia.org/wiki/Elysia_chlorotica)
+[(Christa et al. 2014)](https://pubmed.ncbi.nlm.nih.gov/24258718/)
+
+### Sea slugs that drop their whole body
+
+<a href="https://commons.wikimedia.org/wiki/File:Elysia_marginata_%2814217590519%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Elysia_marginata_%2814217590519%29.jpg/500px-Elysia_marginata_%2814217590519%29.jpg" width="300" alt="The sea slug Elysia marginata"></a>
+
+Two of these chloroplast-stealing slugs can shed everything below the neck,
+heart included. The head crawls off and grows a new body, while the old body
+never grows a new head. The researchers suggest that the stolen chloroplasts
+help keep the head alive while it regrows.
+
+[(Mitoh & Yusa 2021)](https://pubmed.ncbi.nlm.nih.gov/33689716/)
 
 ### Solar-powered worms
 
@@ -312,6 +453,77 @@ cloned _M. structor_ males.
 
 [(Messor ibericus)](https://en.wikipedia.org/wiki/Messor_ibericus#Xenoparity)
 
+### Males that clone themselves
+
+In the little fire ant, queens are clones of their mother and males are clones
+of their father, most likely because the mother's half of the DNA is thrown out
+of the fertilized egg. Males and females therefore have separate gene pools,
+which meet only in the sterile workers.
+
+[(Fournier et al. 2005)](https://www.nature.com/articles/nature03705)
+
+Some _Corbicula_ clams also reproduce from sperm DNA alone (androgenesis), and
+can do it by taking over the eggs of a related species.
+
+[(Hedtke et al. 2008)](https://pubmed.ncbi.nlm.nih.gov/18266987/)
+
+### Ants whose males are two lineages in one body
+
+<a href="https://commons.wikimedia.org/wiki/File:Starr_050610_2340_anoplolepis_gracilipes.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Starr_050610_2340_anoplolepis_gracilipes.jpg/500px-Starr_050610_2340_anoplolepis_gracilipes.jpg" width="300" alt="Yellow crazy ants"></a>
+
+Every male yellow crazy ant is a mix of cells from two distinct lineages. The
+egg and sperm nuclei never fuse, and each divides separately within the same
+egg, so some of his cells descend from his mother's DNA and some from his
+father's.
+
+[(Darras et al. 2023)](https://pubmed.ncbi.nlm.nih.gov/37023182/)
+
+### Borrowing a genome and giving it back
+
+<a href="https://commons.wikimedia.org/wiki/File:Rana_esculenta_on_Nymphaea_edit.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Rana_esculenta_on_Nymphaea_edit.JPG/500px-Rana_esculenta_on_Nymphaea_edit.JPG" width="300" alt="Edible frog on a lily pad"></a>
+
+The edible frog is a hybrid of two other frog species. When it makes eggs or
+sperm it discards one parent species' whole genome and passes on the other
+unmixed (hybridogenesis). It then mates with the species whose genome it threw
+away, which makes a hybrid again.
+
+[(Edible frog)](https://en.wikipedia.org/wiki/Edible_frog)
+
+All-female _Ambystoma_ salamanders around the Great Lakes take sperm from males
+of several other species. Sometimes they use it only to start the egg
+developing, and sometimes they add its genome to their own (kleptogenesis).
+
+[(Unisexual mole salamander)](https://en.wikipedia.org/wiki/Unisexual_mole_salamander)
+[(Bogart et al. 2007)](https://pubmed.ncbi.nlm.nih.gov/17546077/)
+
+### Sex decided by your neighbors
+
+<a href="https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg/500px-Amphiprion_ocellaris_%28Clown_anemonefish%29_by_Nick_Hobgood.jpg" width="300" alt="Two clownfish in an anemone"></a>
+
+A clownfish group has one breeding female, one breeding male and some smaller
+fish that don't breed. If the female disappears, the breeding male turns female
+and takes her place, and the others move up a rank.
+
+[(Clownfish)](https://en.wikipedia.org/wiki/Clownfish)
+
+A green spoonworm (_Bonellia viridis_) larva that touches an adult female
+usually becomes a male 1-3 mm long that lives inside her. One that settles away
+from females usually becomes a female with a body about 15 cm long.
+
+[(Bonellia viridis)](https://en.wikipedia.org/wiki/Bonellia_viridis)
+
+### Pregnant before giving birth
+
+<a href="https://commons.wikimedia.org/wiki/File:Wallabia_bicolor_Jenolan_Caves.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Wallabia_bicolor_Jenolan_Caves.jpg/500px-Wallabia_bicolor_Jenolan_Caves.jpg" width="300" alt="Swamp wallaby"></a>
+
+Swamp wallabies conceive their next young one to two days before giving birth to
+the current one, so a female can be pregnant without a break for her whole
+reproductive life. The new embryo then pauses until the pouch young suckles
+less.
+
+[(Swamp wallaby)](https://en.wikipedia.org/wiki/Swamp_wallaby)
+[(Menzies et al. 2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7084135/)
+
 ### Species with "more than two sexes"?
 
 [(Biology Stack Exchange)](https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-more-than-2-sexes)
@@ -345,8 +557,12 @@ antibodies and to build the receptors T cells use to spot foreign tissue.
 
 ### Sexual cannibalism
 
-Sexual cannibalism is common across the tree of life
+Females eating their mates is best known in spiders and mantises
 [(Sexual cannibalism)](https://en.wikipedia.org/wiki/Sexual_cannibalism)
+
+The male redback spider helps. While mating, he somersaults to place his abdomen
+over the female's mouthparts
+[(Redback spider)](https://en.wikipedia.org/wiki/Redback_spider)
 
 There are other types of cannibalism also
 [(Cannibalism)](https://en.wikipedia.org/wiki/Cannibalism)
@@ -355,11 +571,27 @@ See also: trophic eggs (eggs as food) [(Trophic egg)](https://en.wikipedia.org/w
 
 ### Traumatic insemination
 
-A number of examples listed here [(Sexual conflict)](https://en.wikipedia.org/wiki/Sexual_conflict)
+<a href="https://commons.wikimedia.org/wiki/File:Traumatic_insemination_1_edit1.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Traumatic_insemination_1_edit1.jpg/500px-Traumatic_insemination_1_edit1.jpg" width="300" alt="A male bed bug piercing a female's abdomen"></a>
+
+Male bed bugs ignore the female's genital tract and stab through her abdomen,
+releasing sperm into her body cavity. Females have evolved a special organ at
+the spot where males usually pierce (the spermalege), which seems to limit the
+damage.
+
+Some flatworms are both male and female at once, and they duel with their
+penises. The one that gets stabbed is fertilized and bears the cost of making
+the eggs.
+
+[(Traumatic insemination)](https://en.wikipedia.org/wiki/Traumatic_insemination)
+[(Penis fencing)](https://en.wikipedia.org/wiki/Penis_fencing)
+[(Sexual conflict)](https://en.wikipedia.org/wiki/Sexual_conflict)
 
 ### Odd genitalia
 
-- Kangaroos have "three vaginas" [(Zimmerman, Grist)](https://grist.org/animals/kangaroo-genitals-are-weirder-than-you-ever-thought-possible-2/)
+- Kangaroos have "three vaginas": two at the sides that sperm travel up, and one in the middle for giving birth [(Zimmerman, Grist)](https://grist.org/animals/kangaroo-genitals-are-weirder-than-you-ever-thought-possible-2/) [(Marsupial)](https://en.wikipedia.org/wiki/Marsupial)
+- Male echidnas have a four-headed penis [(Echidna)](https://en.wikipedia.org/wiki/Echidna)
+- In _Neotrogla_, a genus of Brazilian cave insects, the female has the penis. She inserts a spiny organ into the male, who has nothing to insert [(Yoshizawa et al. 2014)](https://pubmed.ncbi.nlm.nih.gov/24746797/)
+- The fruit fly _Drosophila bifurca_ makes sperm almost 6 cm long, over twenty times the length of the male's body [(Drosophila bifurca)](https://en.wikipedia.org/wiki/Drosophila_bifurca)
 
 ### Gynandromorphs
 
@@ -382,16 +614,33 @@ coloring.
 
 <a href="https://commons.wikimedia.org/wiki/File:CalicoCat.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/CalicoCat.jpg/500px-CalicoCat.jpg" width="300" alt="Calico cat"></a>
 
-Female placental mammals are genetic mosaics: each cell randomly inactivates one X
-chromosome early in development, and all descendant cells keep the same X
+Female placental mammals are genetic mosaics: each cell randomly inactivates one
+X chromosome early in development, and all descendant cells keep the same X
 silenced. In calico cats, a coat color gene sits on the X. When a cat's two X
 chromosomes carry different versions, one for orange and one for black, each
-patch of fur shows whichever X is switched on there, making the mosaic
-directly visible. This is why calico cats are almost always female — males (XY)
-have only one X, so no mosaicism occurs.
+patch of fur shows whichever X is switched on there, making the mosaic directly
+visible. This is why calico cats are almost always female — males (XY) have only
+one X, so no mosaicism occurs.
+
+The orange gene itself went unidentified until 2025, when two teams traced it to
+a missing 5,000-letter stretch of DNA at the gene ARHGAP36. The loss switches
+the gene on in pigment cells, where it is normally off.
 
 [(Calico cat)](https://en.wikipedia.org/wiki/Calico_cat)
 [(X-inactivation)](https://en.wikipedia.org/wiki/X-inactivation)
+[(Kaelin et al. 2025)](https://pubmed.ncbi.nlm.nih.gov/40378841/)
+[(Toh et al. 2025)](https://pubmed.ncbi.nlm.nih.gov/40378840/)
+
+### Marmosets with a sibling's blood
+
+Marmosets are usually born as twins that shared a blood supply in the womb, so
+each grows up with some of the other's cells (chimerism). An early study found
+the sibling's DNA in every tissue it tested. Later work that checked cells one
+at a time in brain, liver, kidney and blood found that only blood and immune
+cells came from the sibling, including the immune cells that live in the brain.
+
+[(Ross et al. 2007)](https://pubmed.ncbi.nlm.nih.gov/17389380/)
+[(del Rosario et al. 2026)](https://elifesciences.org/articles/93640)
 
 ### Dosage compensation solved differently across species
 
@@ -407,8 +656,10 @@ different solution:
   chromosomes
 - **Marsupials**: always silence the paternal X (not random like placental
   mammals)
-- **Birds**: no known chromosome-wide compensation — males (ZZ) may just
-  tolerate higher expression than females (ZW)
+- **Birds**: nothing known that silences or boosts a whole chromosome. Instead,
+  genes sensitive to dose are turned up on the female's single Z, and in males a
+  small RNA (miR-2954) keeps those genes in check. Male chicks lacking it die as
+  embryos [(Fallahshahroudi et al. 2025)](https://www.nature.com/articles/s41586-025-09256-9)
 
 [(Dosage compensation)](https://en.wikipedia.org/wiki/Dosage_compensation)
 
@@ -494,10 +745,46 @@ a single X, so some other gene must determine sex.
 
 ### Seven different "genomes" in a single celled organism
 
-Most cells have two genomes — one in the nucleus, one in the mitochondria. This
-single-celled alga has 7
+Most animal cells have two genomes — one in the nucleus, one in the
+mitochondria. The single-celled alga _Cryptomonas gyropyrenoidosa_ has seven:
+
+- its own nucleus
+- its mitochondria
+- its chloroplast
+- the shrunken nucleus (nucleomorph) of a red alga that its ancestor swallowed,
+  which is where the chloroplast came from
+- two species of bacteria living inside it
+- a virus that infects one of those bacteria
 
 [(Phys.org)](https://phys.org/news/2023-04-single-celled-alga-harbor-genomes.html)
+[(George et al. 2023)](https://pubmed.ncbi.nlm.nih.gov/37116483/)
+
+### Fungi that split one genome between nuclei
+
+A nucleus is supposed to hold at least one full set of chromosomes. In two fungi
+that cause crop diseases, _Sclerotinia sclerotiorum_ and _Botrytis cinerea_, a
+cell's single set is divided among its nuclei, so no nucleus has a complete
+copy.
+
+[(Xu et al. 2025)](https://pubmed.ncbi.nlm.nih.gov/40373120/)
+
+### An animal with only one set of chromosomes
+
+Animals normally have two sets of chromosomes in most of their cells. The mite
+_Brevipalpus phoenicis_ consists of females with one set, which reproduce
+without mating. They are genetically male, and a bacterium living in them turns
+them female.
+
+[(Weeks et al. 2001)](https://pubmed.ncbi.nlm.nih.gov/11431565/)
+
+### Mussels with their father's mitochondria
+
+Animals normally get their mitochondria from their mother. Male blue mussels
+also inherit a second type from their father, so there is one mitochondrial
+lineage passed down by females and another passed down by males (doubly
+uniparental inheritance).
+
+[(Wood et al. 2003)](https://pubmed.ncbi.nlm.nih.gov/14512950/)
 
 ### Octopus RNA editing
 
@@ -567,6 +854,16 @@ division, altering traits with no DNA change involved.
 [(Prion)](https://en.wikipedia.org/wiki/Prion)
 [(Yeast prion)](https://en.wikipedia.org/wiki/Yeast_prion)
 
+### Inherited surface patterns in Paramecium
+
+The single-celled _Paramecium_ is covered in rows of beating hairs (cilia) that
+all face the same way. When a row was turned backwards, the cell's descendants
+kept the backwards row. New surface structures are laid down in line with the
+ones already there, so the pattern copies itself with no change in the genes.
+
+[(Beisson & Sonneborn 1965)](https://pubmed.ncbi.nlm.nih.gov/14294056/)
+[(Structural inheritance)](https://en.wikipedia.org/wiki/Structural_inheritance)
+
 ### Transgenerational epigenetic inheritance
 
 Chemical modifications on top of DNA can be passed down across generations
@@ -587,15 +884,17 @@ There are skeptics also
 <a href="https://commons.wikimedia.org/wiki/File:Bdelloid.JPG"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bdelloid.JPG/500px-Bdelloid.JPG" width="300" alt="Bdelloid rotifers and their jaws under an electron microscope"></a>
 
 Bdelloid rotifers are tiny freshwater animals that apparently haven't had sex in
-tens of millions of years. Instead of swapping genes through mating, their
-genomes are packed with DNA from bacteria, fungi, and plants — acquired through
-horizontal gene transfer. They may pick up foreign genes when they dry out and
+tens of millions of years, though their chromosomes show signs of some
+reshuffling, so how asexual they are is still being worked out. Their genomes
+hold many genes from bacteria, fungi, and plants — acquired through horizontal
+gene transfer. They may pick up foreign genes when they dry out and
 revive (desiccation and rehydration), which breaks their DNA and may open it up
 to outside fragments. Some of these foreign genes are functional and help them
 survive.
 
 [(Bdelloid rotifer)](https://en.wikipedia.org/wiki/Bdelloid_rotifer)
 [(Gladyshev et al. 2008)](https://doi.org/10.1126/science.1156407)
+[(Simion et al. 2021)](https://pubmed.ncbi.nlm.nih.gov/34613768/)
 
 ### A bacterial gene in the coffee berry borer beetle
 
@@ -641,6 +940,42 @@ aphids make their own, using genes their ancestors picked up from a fungus.
 [(Acyrthosiphon pisum)](https://en.wikipedia.org/wiki/Acyrthosiphon_pisum)
 [(Moran & Jarvik 2010)](https://pubmed.ncbi.nlm.nih.gov/20431015/)
 
+### An insect that stole a plant's antidote
+
+The whitefly _Bemisia tabaci_, a crop pest, has a plant gene that disarms a
+group of toxins plants make to defend themselves. When researchers engineered
+tomato plants to switch that gene off in the insects feeding on them, the
+whiteflies could no longer detoxify those compounds well.
+
+[(Xia et al. 2021)](https://pubmed.ncbi.nlm.nih.gov/33770502/)
+
+### A shrub that swallowed whole mitochondrial genomes
+
+_Amborella_, a shrub from New Caledonia, has the equivalent of six foreign
+mitochondrial genomes inside its own. They include complete ones from three
+green algae and a moss, and probably got in when whole mitochondria from other
+species fused with its own.
+
+[(Rice et al. 2013)](https://pubmed.ncbi.nlm.nih.gov/24357311/)
+
+### Antifreeze passed between fish
+
+Herring, smelt and sea ravens are distant relatives with nearly the same
+antifreeze protein, which fish between them on the family tree lack. The gene
+seems to have jumped between species, with smelt the likely recipient of one
+transfer.
+
+[(Graham et al. 2008)](https://pubmed.ncbi.nlm.nih.gov/18612417/)
+[(Graham et al. 2012)](https://pubmed.ncbi.nlm.nih.gov/23009612/)
+
+### Ferns that borrowed a light sensor
+
+Many ferns grow well in deep shade with the help of neochrome, a sensor that
+detects both red and blue light. They appear to have acquired the gene from
+hornworts, small moss-like plants, about 179 million years ago.
+
+[(Li et al. 2014)](https://pubmed.ncbi.nlm.nih.gov/24733898/)
+
 ## Viruses, transposons and pseudogenes
 
 ### Viruses that infect viruses
@@ -651,13 +986,46 @@ it. The first, Sputnik, was found in 2008 in a Paris cooling tower.
 
 [(Virophage)](https://en.wikipedia.org/wiki/Virophage)
 
+### Viruses that build a nucleus
+
+Bacteria have no nucleus, but some large viruses that infect them build
+something like one. A protein shell encloses the viral DNA, with copying of the
+DNA going on inside and protein-making kept outside, as in our own cells.
+
+[(Chaikeeratisak et al. 2017)](https://pubmed.ncbi.nlm.nih.gov/28082593/)
+
+### Wasps that inject a tame virus
+
+Many parasitic wasps lay eggs inside living caterpillars and inject virus
+particles along with them, which stop the caterpillar's immune system from
+killing the eggs. In one large group (braconid wasps), the genes that build the
+particles come from an ancient virus and are now a permanent part of the wasp's
+genome. The particles no longer contain those genes and deliver ones that help
+the wasp.
+
+[(Polydnaviriformidae)](https://en.wikipedia.org/wiki/Polydnaviriformidae)
+[(Bézier et al. 2009)](https://pubmed.ncbi.nlm.nih.gov/19213916/)
+
+### A virus becoming part of the koala genome
+
+<a href="https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Koala_climbing_tree.jpg/500px-Koala_climbing_tree.jpg" width="300" alt="Koala climbing a tree"></a>
+
+About 8% of the human genome is left over from ancient retroviruses that got
+into eggs or sperm. In koalas this is happening now: the koala retrovirus is
+inherited in many populations, still spreads as an infection, and is missing
+from the inherited DNA of some isolated koalas, such as those on Kangaroo
+Island.
+
+[(Koala retrovirus)](https://en.wikipedia.org/wiki/Koala_retrovirus)
+[(Hobbs et al. 2017)](https://pubmed.ncbi.nlm.nih.gov/29158564/)
+
 ### Arc — a virus gene co-opted for neuron communication
 
 Arc is a brain gene essential for memory that evolved from an ancient
 retrotransposon, a relative of retroviruses. Its protein assembles into
 virus-like shells, packages its own RNA, and ships it between neurons. In fruit
-flies, an independently captured gene (dArc1) does the same thing —
-your neurons are literally sending each other virus-like packages to communicate.
+flies, an independently captured gene (dArc1) does the same thing — your neurons
+are literally sending each other virus-like packages to communicate.
 
 [(Pastuzyn et al. 2018)](<https://www.cell.com/cell/fulltext/S0092-8674(17)31504-0>)
 [(Ashley et al. 2018)](<https://www.cell.com/cell/fulltext/S0092-8674(17)31502-7>)
