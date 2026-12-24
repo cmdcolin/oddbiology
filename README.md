@@ -13,10 +13,41 @@ Please feel free to make PRs for more stuff!
 
 - [Evolution](#evolution)
 - [Odd organisms](#odd-organisms)
+  - [Myxozoa — animals that became microscopic parasites](#myxozoa--animals-that-became-microscopic-parasites)
+  - [Immortal jellyfish](#immortal-jellyfish)
+  - [Siphonophores — one animal or many?](#siphonophores--one-animal-or-many)
+  - [Wolbachia — the most successful parasite on earth](#wolbachia--the-most-successful-parasite-on-earth)
+  - [Transmissible cancers](#transmissible-cancers)
+  - [A parasite that replaces a fish's tongue](#a-parasite-that-replaces-a-fishs-tongue)
+  - [Barnacles that feminize male crabs](#barnacles-that-feminize-male-crabs)
+  - [A worm with one head and many rear ends](#a-worm-with-one-head-and-many-rear-ends)
+  - [Frogs that hide their blood to turn transparent](#frogs-that-hide-their-blood-to-turn-transparent)
+  - [Fish with clear blood](#fish-with-clear-blood)
+  - [A fish that sees with chlorophyll](#a-fish-that-sees-with-chlorophyll)
+  - [An ecosystem with one species](#an-ecosystem-with-one-species)
+  - [The largest living things](#the-largest-living-things)
 - [Cells](#cells)
 - [New organelles](#new-organelles)
 - [Photosynthetic animals](#photosynthetic-animals)
 - [Sex and reproduction](#sex-and-reproduction)
+  - [Parthenogenesis](#parthenogenesis)
+  - [A clonal species that appeared in the pet trade](#a-clonal-species-that-appeared-in-the-pet-trade)
+  - [Needing sperm without using it](#needing-sperm-without-using-it)
+  - [Queens that lay another species](#queens-that-lay-another-species)
+  - [Males that clone themselves](#males-that-clone-themselves)
+  - [Ants whose males are two lineages in one body](#ants-whose-males-are-two-lineages-in-one-body)
+  - [Borrowing a genome and giving it back](#borrowing-a-genome-and-giving-it-back)
+  - [Sex decided by your neighbors](#sex-decided-by-your-neighbors)
+  - [Pregnant before giving birth](#pregnant-before-giving-birth)
+  - [Species with "more than two sexes"?](#species-with-more-than-two-sexes)
+  - [Male pregnancy](#male-pregnancy)
+  - [Males that fuse into females](#males-that-fuse-into-females)
+  - [Worms that keep a harem of tiny males](#worms-that-keep-a-harem-of-tiny-males)
+  - [Sexual cannibalism](#sexual-cannibalism)
+  - [Traumatic insemination](#traumatic-insemination)
+  - [Odd genitalia](#odd-genitalia)
+  - [Gynandromorphs](#gynandromorphs)
+  - [Shark embryos that eat their siblings](#shark-embryos-that-eat-their-siblings)
 - [Dosage compensation and mosaicism](#dosage-compensation-and-mosaicism)
 - [Genomes](#genomes)
 - [Non-random segregation of chromosomes](#non-random-segregation-of-chromosomes)
@@ -63,6 +94,9 @@ Try our game [(PhyloGuessr)](https://phyloguessr.com) to test your knowledge of 
 ### Unusual evolutionary transitions
 
 - Horses used to be smaller and have multiple toes, similar to a tapir, but it was reduced to where they walk on their "middle finger" [(Sci.News)](https://www.sci.news/paleontology/modern-horse-toes-12022.html) [(Evolution of the horse)](https://en.wikipedia.org/wiki/Evolution_of_the_horse)
+- Two of the three tiny bones in your middle ear used to be jaw bones. They formed the jaw joint in the ancestors of mammals, and still do in reptiles [(Evolution of mammalian auditory ossicles)](https://en.wikipedia.org/wiki/Evolution_of_mammalian_auditory_ossicles)
+- The swim bladder that keeps most fish afloat evolved from lungs. Darwin had guessed it was the other way around [(Swim bladder)](https://en.wikipedia.org/wiki/Swim_bladder)
+- Flatfish such as plaice and halibut start life with an eye on each side of the head, then one eye moves across to join the other. Fossils show halfway stages, in extinct adult fish whose eye had moved only part of the way [(Friedman 2008)](https://pubmed.ncbi.nlm.nih.gov/18615083/)
 
 ### Evolutionary hypotheses
 
@@ -130,6 +164,17 @@ rebuild the juvenile body, a process called transdifferentiation.
 
 [(Turritopsis dohrnii)](https://en.wikipedia.org/wiki/Turritopsis_dohrnii)
 [(Natural History Museum)](https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html)
+
+### Siphonophores — one animal or many?
+
+<a href="https://commons.wikimedia.org/wiki/File:Photographs_of_living_siphonophores.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Photographs_of_living_siphonophores.jpg/500px-Photographs_of_living_siphonophores.jpg" width="300" alt="Photographs of several living siphonophores"></a>
+
+A siphonophore, such as the Portuguese man o' war, looks like one jellyfish but
+is a colony. It grows from a single egg by budding off genetically identical
+units (zooids), each built like a small animal and specialized for one job, such
+as swimming, catching food or reproducing.
+
+[(Siphonophore)](https://en.wikipedia.org/wiki/Siphonophore)
 
 ### Wolbachia — the most successful parasite on earth
 
@@ -414,13 +459,20 @@ provide oxygen and the embryo provides CO2 and nutrients.
 
 ### Parthenogenesis
 
-Parthenogenesis is reproduction where an embryo grows from unfertilized eggs
+<a href="https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/202306_Varanus_komodoensis.jpg/500px-202306_Varanus_komodoensis.jpg" width="300" alt="Komodo dragon"></a>
+
+Parthenogenesis is reproduction where an embryo grows from an unfertilized egg.
+Some species, including several whiptail lizards, are entirely female and
+reproduce only this way.
+
+Others normally mate but can also do without a male:
+
+- Two Komodo dragons kept apart from males produced young anyway, and one of them later had more by mating [(Watts et al. 2006)](https://pubmed.ncbi.nlm.nih.gov/17183308/)
+- Two California condors each had a fatherless chick while living with a fertile male they had already bred with [(Ryder et al. 2021)](https://pubmed.ncbi.nlm.nih.gov/34718632/)
+- It has also been seen in sharks, snakes and an American crocodile [(Booth et al. 2023)](https://pubmed.ncbi.nlm.nih.gov/37282490/)
+
 [(Parthenogenesis)](https://en.wikipedia.org/wiki/Parthenogenesis)
-
-Some species (e.g. whiptail lizards) are entirely female
 [(ScienceABC)](https://www.scienceabc.com/nature/animals/are-there-any-all-female-species-in-the-wild.html)
-
-There are other types of asexual reproduction as well
 [(Asexual reproduction)](https://en.wikipedia.org/wiki/Asexual_reproduction)
 
 ### A clonal species that appeared in the pet trade
@@ -526,9 +578,15 @@ less.
 
 ### Species with "more than two sexes"?
 
-[(Biology Stack Exchange)](https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-more-than-2-sexes)
+Biologists define male and female by the size of the sex cells: males make small
+ones (sperm) and females make large ones (eggs). Many fungi and single-celled
+organisms make sex cells that are all the same size, so they have mating types
+instead of sexes. A cell can pair only with a different type, and there can be
+far more than two.
 
-See also [(Sexual system)](https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems)
+[(Mating type)](https://en.wikipedia.org/wiki/Mating_type)
+[(Sexual system)](https://en.wikipedia.org/wiki/Sexual_system#List_of_sexual_systems)
+[(Biology Stack Exchange)](https://biology.stackexchange.com/questions/77371/are-there-lifeforms-that-have-more-than-2-sexes)
 
 - The split gill mushroom _Schizophyllum commune_ has an estimated 23,328 mating types [(Schizophyllum commune)](https://en.wikipedia.org/wiki/Schizophyllum_commune)
 - The ciliate _Tetrahymena thermophila_ has seven [(Tetrahymena)](https://en.wikipedia.org/wiki/Tetrahymena)
@@ -538,9 +596,13 @@ See also [(Sexual system)](https://en.wikipedia.org/wiki/Sexual_system#List_of_s
 
 <a href="https://commons.wikimedia.org/wiki/File:Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg/500px-Hippocampus_hippocampus_%28on_Ascophyllum_nodosum%29.jpg" width="300" alt="Seahorse"></a>
 
-Male seahorses carry and give birth to the young
+In seahorses, pipefish and seadragons, the female lays her eggs on or in the
+male and he carries them until they hatch. Seahorses have a closed pouch, and in
+the pot-bellied seahorse the father passes fats and protein to the embryos as
+they grow.
 
 [(Male pregnancy)](https://en.wikipedia.org/wiki/Male_pregnancy)
+[(Skalkos et al. 2024)](https://pubmed.ncbi.nlm.nih.gov/38377683/)
 
 ### Males that fuse into females
 
@@ -554,6 +616,18 @@ antibodies and to build the receptors T cells use to spot foreign tissue.
 
 [(Anglerfish)](https://en.wikipedia.org/wiki/Anglerfish#Reproduction)
 [(Swann et al. 2020)](https://pubmed.ncbi.nlm.nih.gov/32732279/)
+
+### Worms that keep a harem of tiny males
+
+<a href="https://commons.wikimedia.org/wiki/File:Osedax_roseus.jpg"><img src="https://upload.wikimedia.org/wikipedia/commons/1/12/Osedax_roseus.jpg" width="150" alt="A female Osedax roseus worm removed from bone"></a>
+
+_Osedax_ worms have no mouth or gut, and live by boring into the bones of dead
+whales on the seafloor. In most species the worms you can see are all female.
+The males are microscopic, never grow past the larval stage, and live by the
+dozen in the tube around a female.
+
+[(Osedax)](https://en.wikipedia.org/wiki/Osedax)
+[(Vrijenhoek et al. 2008)](https://pubmed.ncbi.nlm.nih.gov/18986498/)
 
 ### Sexual cannibalism
 
@@ -607,6 +681,16 @@ coloring.
 
 [(Gynandromorph)](https://en.wikipedia.org/wiki/Gynandromorph)
 [(Nautilus)](https://nautil.us/half-male-half-female-total-animal-234910/)
+
+### Shark embryos that eat their siblings
+
+<a href="https://commons.wikimedia.org/wiki/File:Sand_tiger_shark_%28Carcharias_taurus%29.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sand_tiger_shark_%28Carcharias_taurus%29.jpg/500px-Sand_tiger_shark_%28Carcharias_taurus%29.jpg" width="300" alt="Sand tiger shark"></a>
+
+A sand tiger shark has two wombs that can start out with up to 50 embryos. In
+each one, the first embryo to reach about 10 cm long eats all the others, then
+lives on unfertilized eggs until birth, so only two pups are born.
+
+[(Sand tiger shark)](https://en.wikipedia.org/wiki/Sand_tiger_shark)
 
 ## Dosage compensation and mosaicism
 
