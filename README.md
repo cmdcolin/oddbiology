@@ -1010,13 +1010,14 @@ the wasp.
 
 <a href="https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Koala_climbing_tree.jpg/500px-Koala_climbing_tree.jpg" width="300" alt="Koala climbing a tree"></a>
 
-About 8% of the human genome is left over from ancient retroviruses that got
-into eggs or sperm. In koalas this is happening now: the koala retrovirus is
-inherited in many populations, still spreads as an infection, and is missing
-from the inherited DNA of some isolated koalas, such as those on Kangaroo
-Island.
+An estimated 5-8% of the human genome is left over from ancient retroviruses
+that got into eggs or sperm. In koalas this is happening now: the koala
+retrovirus is inherited in many populations, still spreads as an infection, and
+is missing from the inherited DNA of some isolated koalas, such as those on
+Kangaroo Island.
 
 [(Koala retrovirus)](https://en.wikipedia.org/wiki/Koala_retrovirus)
+[(Endogenous retrovirus)](https://en.wikipedia.org/wiki/Endogenous_retrovirus)
 [(Hobbs et al. 2017)](https://pubmed.ncbi.nlm.nih.gov/29158564/)
 
 ### Arc — a virus gene co-opted for neuron communication
